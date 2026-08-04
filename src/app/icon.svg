@@ -1,6 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- Placeholder favicon. Replace with the real RTD mark (same filename),
-       or drop an icon.png/favicon.ico beside it. -->
+  <!-- Favicon derived from the RTD road-swoosh mark. Replace with an export
+       from the original logo when available (same filename). -->
   <rect width="64" height="64" rx="14" fill="#101012"/>
-  <text x="32" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#2ec4b6">RTD</text>
+  <g fill="#6cc6b8">
+    <polygon points="10,46 30,46 50,26 32,26"/>
+    <polygon points="36,20 48,20 54,14 42,14"/>
+  </g>
 </svg>

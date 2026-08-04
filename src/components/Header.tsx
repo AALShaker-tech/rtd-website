@@ -20,7 +20,7 @@ export function Header() {
       <div className="luxe-container flex h-16 items-center justify-between gap-4">
         <Link href="/" className="flex items-center">
           {/* eslint-disable-next-line @next/next/no-img-element -- static brand asset, swapped in place */}
-          <img src="/brand/logo.svg" alt={`RTD — ${pick(t.brand.tagline)}`} className="h-9 w-auto" />
+          <img src="/brand/logo.svg" alt={`RTD — ${pick(t.brand.tagline)}`} className="h-10 w-auto" />
         </Link>
         <nav className="hidden items-center gap-6 md:flex">
           {links.map((l) => (

@@ -26,9 +26,16 @@ export default function OpengraphImage() {
           color: "#ffffff",
         }}
       >
-        <div style={{ display: "flex", alignItems: "baseline", gap: 28 }}>
-          <div style={{ fontSize: 148, fontWeight: 700, color: "#2ec4b6", letterSpacing: 6 }}>RTD</div>
-          <div style={{ fontSize: 44, color: "#7fded4", letterSpacing: 10 }}>PREMIUM RIDE</div>
+        <div style={{ display: "flex", alignItems: "center", gap: 40 }}>
+          <svg width="220" height="110" viewBox="0 0 180 120">
+            <polygon points="10,110 82,110 148,62 76,62" fill="#6cc6b8" />
+            <polygon points="94,52 136,52 152,40 110,40" fill="#6cc6b8" />
+          </svg>
+          <div style={{ fontSize: 150, fontWeight: 700, color: "#ffffff", letterSpacing: 4 }}>RTD</div>
+          <div style={{ display: "flex", flexDirection: "column", color: "#6cc6b8", fontSize: 40, fontWeight: 600, letterSpacing: 4 }}>
+            <div>PREMIUM</div>
+            <div>RIDE</div>
+          </div>
         </div>
         <div style={{ fontSize: 30, color: "rgba(255,255,255,0.65)", marginTop: 36 }}>
           Luxury chauffeured transportation · Saudi Arabia · rtd.sa
