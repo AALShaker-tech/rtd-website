@@ -1,0 +1,173 @@
+{
+  "path": "/new-page",
+  "label": "من نحن",
+  "seo": {
+    "title": "Luxurious Mercedes-Maybach Van Hire Services by RTD",
+    "description": "Experience luxury travel with RTD in Saudi Arabia! Discover our Mercedes-Maybach vans for fixed-rate airport transfers or hourly rentals. Contact us today!",
+    "keywords": "luxury Mercedes-Maybach van hire,Mercedes-Maybach rental Saudi Arabia,high-end van services,RTD luxury transport,airport transfer Mercedes-Maybach,Saudi Arabia luxury vans,chauffeur-driven Mercedes vans,Riyadh premium van hire,luxurious van rental service,Mercedes Maybach airport pickup,fixed price van hire Saudi Arabia,prestigious van rental experience,contact for luxury van hire,exclusive van rental services,RTD premium travel solutions,luxury transport Riyadh,Mercedes-Maybach hourly rental,luxurious travel Saudi Arabia",
+    "headCode": "",
+    "footerCode": "",
+    "Image": {
+      "_id": "678cbf20e6599c7a192547d8",
+      "type": "getty",
+      "preview": "https://media.gettyimages.com/id/2186871414/photo/bush-in-october.jpg?b=1&s=2048x2048&w=0&k=20&c=ysx2If6XmvPHOaDpPXwC707eIiU9mmbizjBtS_Asc5s=",
+      "Business": "6738d68d4ecb32146bcaec36",
+      "createdAt": "2025-01-19T09:00:16.949Z",
+      "download": "2186871414",
+      "description": "Bush in October",
+      "brandingToWebsite": false,
+      "url": "https://cdn.durable.co/getty/12mlYOEW5GWo5NyEjWCULCifNgF6WWf8t6zx3BQIWe8Tcgv2gq3X5zjXBxADLK6T.jpeg",
+      "__v": 0
+    }
+  },
+  "blocks": [
+    {
+      "_id": "678f5d3d20299f5f71ca3608",
+      "WebsiteBlock": {
+        "_id": "663520431de5b0b9ffa29412",
+        "type": "plain-text",
+        "name": "Header text",
+        "source": "durable",
+        "category": "section",
+        "order": 6,
+        "taxonomy": "section",
+        "categories": [
+          "content"
+        ]
+      },
+      "type": "plain-text",
+      "idx": 1,
+      "headline": " النقل الفاخر بلمسة من الامتياز",
+      "content": " شركة رتد متخصصة في تأجير السيارات الفاخرة مع سائقين محترفين، نقدم تجربة تنقل راقية\n.ومريحة للشخصيات الهامة والذين يبحثون عن الخصوصية والفخامة\n\nأسطولنا من سيارات مرسيدس مايباخ فان بتشكيتها المتنوعة نضمن أن كل رحلة تكون تجربة\n.فريدة من نوعها، تجمع بين الراحة، والاناقة والتميز",
+      "layers": {
+        "image": {
+          "enabled": false
+        },
+        "overlay": {
+          "type": "solid",
+          "direction": null
+        },
+        "palette": "color2"
+      },
+      "spacing": {
+        "minHeight": "min-h-60",
+        "top": "large",
+        "bottom": "large"
+      },
+      "align": "right",
+      "orientation": "vertical",
+      "bodyTextStyle": "lg",
+      "headingTextStyle": "lg",
+      "tagline": "... من نحن",
+      "logging": []
+    },
+    {
+      "_id": "678f5d5620299f5f71ca3609",
+      "WebsiteBlock": {
+        "_id": "663520431de5b0b9ffa29412",
+        "type": "plain-text",
+        "name": "Header text",
+        "source": "durable",
+        "category": "section",
+        "order": 6,
+        "taxonomy": "section",
+        "categories": [
+          "content"
+        ]
+      },
+      "type": "plain-text",
+      "idx": 2,
+      "headline": "  النقل الفاخر بلمسة من الامتياز",
+      "content": "رؤيتنا هي أن نكون الخيار الاول للنقل الفاخر للشخصيات الهامة في المملكة، من خل تقديم أعلى معايير الجودة والاحترافية في كل رحلة، ونضمان تجربة فريدة ومريحة لعمئنا المميزين",
+      "layers": {
+        "image": {
+          "enabled": false
+        },
+        "overlay": {
+          "type": "solid",
+          "direction": null
+        },
+        "palette": "color3"
+      },
+      "spacing": {
+        "minHeight": "min-h-60",
+        "top": "medium",
+        "bottom": "medium"
+      },
+      "align": "right",
+      "orientation": "vertical",
+      "tagline": "... رؤيتنا",
+      "logging": []
+    },
+    {
+      "_id": "678f608a20299f5f71ca360a",
+      "WebsiteBlock": {
+        "_id": "629f98a1eb0b4972268051a7",
+        "type": "text",
+        "name": "Text",
+        "source": "durable",
+        "category": "section",
+        "order": 6,
+        "taxonomy": "section",
+        "categories": [
+          "content"
+        ]
+      },
+      "type": "about",
+      "idx": 3,
+      "content": "<h2 style=\"white-space:pre-line\">...خدماتنا</h2>\n<p>: نقدم خدمات نقل متكاملة للشخصيات الهامة ورجال الاعمال و تشمل </p>\n<p>رحلات من وإلى المطار  , الفعاليات والمؤتمرات , رحلات تأجير بالساعة أو اليوم  , رحلات بين المدن الرئيسية</p>",
+      "layers": {
+        "image": {
+          "enabled": false
+        },
+        "overlay": {
+          "type": "solid",
+          "direction": null
+        },
+        "palette": "color4"
+      },
+      "spacing": {
+        "minHeight": "min-h-60",
+        "top": "small",
+        "bottom": "small"
+      },
+      "align": "right",
+      "logging": []
+    },
+    {
+      "_id": "678f627420299f5f71ca360c",
+      "WebsiteBlock": {
+        "_id": "629f98a1eb0b4972268051a7",
+        "type": "text",
+        "name": "Text",
+        "source": "durable",
+        "category": "section",
+        "order": 6,
+        "taxonomy": "section",
+        "categories": [
+          "content"
+        ]
+      },
+      "type": "about",
+      "idx": 4,
+      "content": "<h2 style=\"white-space:pre-line\">...أسطولنا</h2>\n<p>الفخامة تتجسد في التفاصيل </p>\n<p>يتكون أسطولنا من سيارات مرسيدس مايباخ فان ، المزودة بتشكيلات داخلية متنوعة تناسب احتياجات الضيوف. سواء كنت ً تفضل مساحة مفتوحة للاسترخاء أو إعدادا ً مخصصا للاجتماعات ، كما يمكننا تلبية جميع متطلباتك بأعلى درجات الراحة</p>",
+      "layers": {
+        "image": {
+          "enabled": false
+        },
+        "overlay": {
+          "type": "solid",
+          "direction": null
+        },
+        "palette": "color3"
+      },
+      "spacing": {
+        "minHeight": "min-h-60",
+        "top": "small",
+        "bottom": "medium"
+      },
+      "align": "right",
+      "logging": []
+    }
+  ]
+}
