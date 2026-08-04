@@ -1,0 +1,27 @@
+{
+  "path": "/privacy-policy",
+  "label": "سياسة الخصوصية",
+  "seo": {
+    "title": "سياسة الخصوصية | RTD",
+    "description": "سياسة الخصوصية لموقع رتد للنقل الفاخر."
+  },
+  "_note": "Deliberate placeholder. The legacy 2018 policy from Durable describes a marketplace mobile app (not this chauffeur service), duplicates sections, and predates Saudi PDPL — do not port it. Archive the extracted original at content/legal/legacy-privacy-2018.html and have a PDPL-compliant policy drafted.",
+  "blocks": [
+    {
+      "type": "page-heading",
+      "headline": "سياسة الخصوصية",
+      "layers": { "palette": "sand" }
+    },
+    {
+      "type": "privacy-policy",
+      "layers": { "palette": "sand" },
+      "body": "<p>نلتزم في رتد للنقل الفاخر بحماية خصوصية زوارنا وعملائنا وفق نظام حماية البيانات الشخصية في المملكة العربية السعودية (PDPL).</p><p>نجمع البيانات التي تقدمها لنا عبر نموذج التواصل (الاسم، البريد الإلكتروني، رقم الجوال، اسم الشركة، ومضمون الرسالة) ونستخدمها حصراً للرد على طلبك وتقديم خدماتنا، ولا نشاركها مع أي طرف ثالث لأغراض تسويقية.</p><p>سياسة الخصوصية الكاملة قيد التحديث حالياً. لأي استفسار حول بياناتك الشخصية، تواصل معنا على الرقم <a href=\"tel:920033899\">920033899</a>.</p>"
+    },
+    {
+      "type": "cta",
+      "headline": "لديك استفسار؟",
+      "buttons": [{ "label": "اضغط للتواصل معنا", "href": "tel:920033899", "variant": "primary" }],
+      "layers": { "palette": "teal" }
+    }
+  ]
+}

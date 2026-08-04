@@ -1,0 +1,45 @@
+{
+  "brand": "RTD | رتد للنقل الفاخر",
+  "domain": "https://rtd.sa",
+  "colors": {
+    "primary": "#2B5038",
+    "secondary": "#D46147",
+    "teal": "#6DC7BE",
+    "ink": "#1E1A1A",
+    "sand": "#F3EDE6",
+    "black": "#000000"
+  },
+  "palettes": {
+    "teal": { "bg": "#6DC7BE", "accent": "#1E1A1A", "text": "#1E1A1A" },
+    "black": { "bg": "#000000", "accent": "#1E1A1A", "text": "#FFFFFF" },
+    "sand": { "bg": "#F3EDE6", "accent": "#1E1A1A", "text": "#1E1A1A" },
+    "ink": { "bg": "#1E1A1A", "accent": "#FFFFFF", "text": "#FFFFFF" }
+  },
+  "fonts": {
+    "heading": { "family": "Inter Tight", "weight": 400, "lineHeight": 1.11, "scale": 1.25 },
+    "body": { "family": "Open Sans", "weight": 400 }
+  },
+  "cornerRadius": "1rem",
+  "logo": { "src": "/media/brand/7KmrOpqQ8ZlX-m8JkYs4C.png", "heightDesktop": 80, "heightMobile": 40 },
+  "favicon": "/media/brand/54655-200.png",
+  "header": {
+    "sticky": true,
+    "align": "left",
+    "style": "round-bold",
+    "cta": { "label": "اضغط للتواصل معنا", "href": "tel:920033899" }
+  },
+  "footer": {
+    "style": "split-right",
+    "cta": { "label": "اضغط هنا للتواصل معنا", "href": "tel:00966920033899" }
+  },
+  "nav": [
+    { "slug": "/", "label": "الصفحة الرئيسة", "showOnHeader": true, "showOnFooter": true },
+    { "slug": "/executive", "label": "الفئة التنفيذية", "showOnHeader": true, "showOnFooter": true },
+    { "slug": "/royal", "label": "فئة رويال", "showOnHeader": true, "showOnFooter": true },
+    { "slug": "/classic", "label": "فئة كلاسك", "showOnHeader": true, "showOnFooter": true },
+    { "slug": "/book", "label": "اختار رحلتك", "showOnHeader": true, "showOnFooter": true },
+    { "slug": "/about", "label": "من نحن", "showOnHeader": true, "showOnFooter": true },
+    { "slug": "/privacy-policy", "label": "سياسة الخصوصية", "showOnHeader": false, "showOnFooter": true }
+  ],
+  "bookingApp": "https://rtd-production-e284.up.railway.app/"
+}

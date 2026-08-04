@@ -2,26 +2,30 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans Arabic",
-    sans-serif;
-  --font-serif: "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+/* Heading scale per the Durable theme: Inter Tight 400, lineHeight 1.11.
+   Arabic glyphs fall back to Noto Kufi Arabic / Noto Sans Arabic (loaded in
+   the root layout) since Inter Tight and Open Sans are Latin-only. */
+
+html {
+  scroll-behavior: smooth;
 }
 
-@layer components {
-  .luxe-container {
-    @apply mx-auto w-full max-w-6xl px-5 md:px-8;
-  }
-  .accent-rule {
-    @apply h-0.5 w-14 rounded-full bg-accent-gradient;
-  }
-  .btn-accent {
-    @apply inline-flex items-center justify-center rounded-full bg-accent-gradient px-7 py-3 text-sm font-semibold text-charcoal-950 shadow-luxe transition hover:brightness-105;
-  }
-  .btn-outline {
-    @apply inline-flex items-center justify-center rounded-full border border-teal/60 px-7 py-3 text-sm font-semibold text-teal-light transition hover:bg-teal/10;
-  }
-  .luxe-card {
-    @apply rounded-2xl border border-charcoal-100 bg-white shadow-card;
-  }
+body {
+  @apply bg-sand font-sans text-ink antialiased;
+}
+
+.prose-rtl p + p {
+  margin-top: 1rem;
+}
+
+.prose-rtl h2 {
+  @apply mt-8 font-heading text-2xl;
+}
+
+.prose-rtl img {
+  @apply my-6 h-auto max-w-full rounded-2xl;
+}
+
+.prose-rtl a {
+  @apply underline underline-offset-4;
 }

@@ -1,19 +1,17 @@
 import { conciergeUrl } from "@/lib/site";
-import { CONTACT } from "@/i18n/dictionaries";
 
 /**
  * Agent-facing markdown renditions of the public pages, served when a client
- * asks for `Accept: text/markdown` (see src/middleware.ts). The corporate site
- * is informational; all transactional capability lives on the concierge
- * platform, so every page points agents there.
+ * asks for `Accept: text/markdown` (see src/middleware.ts). Mirrors the
+ * content in content/pages/*.json; update both together.
  */
+
+const PHONE = "920033899";
 
 const bookingBlock = `## Booking & contact
 
-- Unified phone number: ${CONTACT.phone}
-- Build a door-to-door journey: ${conciergeUrl("/journey")}
-- Ready-made packages: ${conciergeUrl("/packages")}
-- Track a request by reference number: ${conciergeUrl("/status")}
+- Unified phone number: ${PHONE}
+- Door-to-door booking app: https://rtd-production-e284.up.railway.app/
 
 ## For agents
 
@@ -26,68 +24,61 @@ The concierge platform is the machine-readable, transactional surface:
 - Agent auth guide: ${conciergeUrl("/auth.md")}
 `;
 
-const classesBlock = `## Vehicle classes
+const pricingBlock = `## Pricing (fixed, SAR)
 
-- **Classic (فئة كلاسك)** — refined, comfortable sedans for everyday journeys and airport transfers.
-- **Executive (الفئة التنفيذية)** — business-grade vehicles and chauffeurs for meetings, delegations and corporate travel.
-- **Royal (فئة رويال)** — the most exclusive vehicles for VIP arrivals, weddings and state-level occasions.
+- Airport transfer (airport → central Riyadh): from 700 SAR
+- Hourly service (any destination): 1000 SAR / 4 hours — most popular
+- Full-day service: from 2500 SAR
+- Riyadh → Qassim / Eastern Province (one way): from 3000 SAR
+
+All services include water, Wi-Fi, screens, high privacy, and a coffee machine.
 `;
 
-const home = `# RTD Premium Ride — رحلات فاخرة
+const classesBlock = `## Vehicle classes (Mercedes-Maybach vans)
 
-RTD Premium Ride is a Saudi chauffeured luxury transportation company
-(Arabic-first, English available). It offers three chauffeured vehicle
-classes — Classic, Executive and Royal — and a door-to-door airport journey
-service: home pickup → in-airport assistance → arrival meet & greet → hotel
-transfer → return trip. Every request receives a tailored offer; no fixed
-prices are published.
+- **Classic (فئة كلاسك)** — /classic — 6 passengers, spacious seating, ambient lighting, wireless charging, curtains.
+- **Executive (الفئة التنفيذية)** — /executive — 4 passengers, reclining seats, work tables & control screen, massage, heating/cooling.
+- **Royal (فئة رويال)** — /royal — 5 passengers, the same executive amenities with an extra seat.
+`;
 
-${classesBlock}
-${bookingBlock}`;
+const home = `# RTD — رتد للنقل الفاخر
 
-const about = `# About RTD Premium Ride
-
-RTD Premium Ride is a Saudi luxury transportation company built around one
-belief: getting there should feel as good as arriving. Professional
-chauffeurs, an immaculate fleet, and service in Arabic and English.
-
-With the door-to-door service, that same standard extends to the entire
-airport journey — from home, through the terminal, to the hotel and back.
-
-${bookingBlock}`;
-
-const fleet = `# RTD vehicle classes
-
-Three chauffeured classes, one standard of care.
+RTD (rtd.sa) is a Saudi chauffeured luxury transportation company operating
+Mercedes-Maybach vans in Riyadh and across Saudi Arabia. Arabic-first site.
+Services: airport transfers, hourly hire, full-day hire, and intercity trips.
 
 ${classesBlock}
+${pricingBlock}
 ${bookingBlock}`;
 
-const services = `# RTD door-to-door journeys
+const about = `# About RTD — من نحن
 
-Compose a complete airport journey. Every service can be added or skipped —
-clients pay only for what the trip needs.
-
-- **Home pickup** — a chauffeured luxury vehicle collects you from your door, timed to your flight.
-- **In-airport assistance** — meet & assist through check-in, baggage and security at departure.
-- **Arrival meet & greet** — a dedicated agent welcomes you at your destination.
-- **Hotel & city transfers** — seamless chauffeured transfer to your hotel or residence.
-- **Return journey** — the same care in reverse, configured independently.
+RTD delivers luxury transport with a touch of excellence (النقل الفاخر بلمسة
+من الامتياز): professional chauffeurs, an immaculate Mercedes-Maybach fleet,
+and door-to-door hospitality in Riyadh and between Saudi cities.
 
 ${bookingBlock}`;
 
-const contact = `# Contact RTD Premium Ride
+const classPage = (name: string, slug: string) => `# RTD ${name} class
 
-- Unified phone number: ${CONTACT.phone}
-- WhatsApp: available via the number above and in booking confirmations
-- Online: submit a journey request and receive a personal offer
+See ${slug} for the amenity list and photo gallery.
 
+${classesBlock}
+${pricingBlock}
+${bookingBlock}`;
+
+const book = `# Choose your trip — اختار رحلتك
+
+Pick a service and book directly in the booking app, or call ${PHONE}.
+
+${pricingBlock}
 ${bookingBlock}`;
 
 export const AGENT_MARKDOWN: Record<string, { title: string; body: string }> = {
-  "/": { title: "RTD Premium Ride", body: home },
-  "/about": { title: "About RTD Premium Ride", body: about },
-  "/fleet": { title: "RTD vehicle classes", body: fleet },
-  "/services": { title: "RTD door-to-door journeys", body: services },
-  "/contact": { title: "Contact RTD Premium Ride", body: contact },
+  "/": { title: "RTD — رتد للنقل الفاخر", body: home },
+  "/about": { title: "About RTD", body: about },
+  "/executive": { title: "RTD Executive class", body: classPage("Executive", "/executive") },
+  "/royal": { title: "RTD Royal class", body: classPage("Royal", "/royal") },
+  "/classic": { title: "RTD Classic class", body: classPage("Classic", "/classic") },
+  "/book": { title: "Choose your trip", body: book },
 };

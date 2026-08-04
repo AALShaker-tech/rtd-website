@@ -1,0 +1,96 @@
+{
+  "path": "/",
+  "label": "الصفحة الرئيسة",
+  "seo": {
+    "title": "RTD | رتد للنقل الفاخر — هنا تتجسد الرفاهية في التنقل",
+    "description": "خدمات نقل فاخرة بسيارات مرسيدس مايباخ في الرياض والسعودية: نقل من المطار، حجز بالساعة، وخدمة كامل اليوم. تواصل معنا على 920033899."
+  },
+  "blocks": [
+    {
+      "type": "banner",
+      "headline": "هنا تتجسد الرفاهية في التنقل",
+      "body": "تواصل معنا على الرقم / 920033899",
+      "buttons": [
+        { "label": "✨ جديد: خدمة من الباب للباب – احجز الآن", "href": "https://rtd-production-e284.up.railway.app/", "variant": "primary" }
+      ],
+      "align": "right",
+      "verticalAlign": "bottom",
+      "mergeWithHeader": true,
+      "layers": {
+        "palette": "black",
+        "image": { "src": "/media/home/backgrounds/17N3j27Xs2p0-WC4W6goY.jpg", "opacity": 0.22, "positionX": "20%", "positionY": "55%" }
+      },
+      "spacing": { "minHeight": "92vh" }
+    },
+    {
+      "type": "service-list",
+      "tagline": "رحلة فاخرة",
+      "headline": "استمتع برحلات فاخرة على اسطولنا المتنوع",
+      "layers": { "palette": "sand" },
+      "items": [
+        { "title": "كلاسك", "href": "/classic", "cta": "تعرف عليها", "image": "/media/home/3bn4hXsNDSXV-lc5y0hZe.jpg" },
+        { "title": "التنفيذي", "href": "/executive", "cta": "تعرف عليها", "image": "/media/home/18KkJ4bwp8rk-diNR0Bqa.jpg" },
+        { "title": "رويال", "href": "/royal", "cta": "تعرف عليها", "image": "/media/home/24ZDkUuWedw2-R0h2dLfG.jpg" }
+      ]
+    },
+    {
+      "type": "pricing-table",
+      "headline": "اسعارنا",
+      "layers": { "palette": "ink" },
+      "plans": [
+        {
+          "title": "خدمة النقل من المطار",
+          "price": "700 SAR",
+          "unit": "تبداء للخدمة",
+          "desc": "تكون الرحلات من المطار الى وسط مدينة الرياض",
+          "features": ["مياه", "Wi-Fi", "شاشة", "خصوصية عالية", "مكينة قهوة"]
+        },
+        {
+          "title": "خدمة النقل بالساعة",
+          "price": "1000 SAR",
+          "unit": "4 Hour",
+          "popular": true,
+          "desc": "تكون الرحلة الى اي مكان في غضون الوقت المحدد",
+          "features": ["مياه", "خصوصة عالية", "Wi-Fi", "شاشة", "مكينة قهوة"]
+        },
+        {
+          "title": "خدمة كامل اليوم",
+          "price": "2500 SAR",
+          "unit": "تبداء لليوم",
+          "desc": "استمتع بيوم كامل من الفاخر، المصمم للعمل أو الترفيه مع أقصى درجات الراحة",
+          "features": ["مشروبات", "خصوصية عالية", "Wi-Fi", "مرشد سياحي عن الرغبة", "مكينة قهوة"]
+        },
+        {
+          "title": "خدمة النقل من الرياض الى القصيم - الشرقية",
+          "price": "3000 SAR",
+          "unit": "تبداء للرحلة اتجاه واحد",
+          "desc": "تكون الرحلات من الرياض الى وسط مدينة القصيم او الشرقية للاتجاه الواحد",
+          "features": ["مياه", "Wi-Fi", "شاشة", "خصوصية عالية", "مكينة قهوة"]
+        }
+      ]
+    },
+    {
+      "type": "contact",
+      "headline": "تعاقد معنا في رتد للتتميز بضيافتك",
+      "body": "بنكون في خدمتك في اقرب وقت ممكن",
+      "submitLabel": "ارسل",
+      "layers": { "palette": "sand" },
+      "fields": [
+        { "name": "name", "label": "الاسم", "kind": "text", "required": true },
+        { "name": "email", "label": "البريد الالكتروني", "kind": "email", "required": true },
+        { "name": "phone", "label": "رقم الجوال", "kind": "tel", "required": false },
+        { "name": "company", "label": "اسم الشركة", "kind": "text", "required": false },
+        { "name": "message", "label": "مضمون الرسالة", "kind": "textarea", "required": true }
+      ]
+    },
+    {
+      "type": "map",
+      "headline": "موقعنا",
+      "address": "الرياض Saudi Arabia",
+      "lat": 24.7135517,
+      "lng": 46.6752957,
+      "theme": "dark",
+      "layers": { "palette": "ink" }
+    }
+  ]
+}
