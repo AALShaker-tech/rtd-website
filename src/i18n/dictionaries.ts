@@ -6,35 +6,41 @@ export interface Bi {
 }
 
 /**
- * Draft bilingual copy for the corporate site. Grounded in the concierge
- * platform's real catalogs (services, fleet, cities); facts marked DRAFT in
- * comments are placeholders awaiting review against the current rtd.sa content.
+ * Bilingual copy for the corporate site, aligned with the live rtd.sa
+ * branding (RTD Premium Ride): Arabic-first, teal identity, three vehicle
+ * classes, unified contact number. Copy still marked as draft where the
+ * Durable site's full text hasn't been captured yet.
  */
 export const dict = {
   brand: {
     name: { en: "RTD", ar: "RTD" },
-    tagline: { en: "Luxury Airport Concierge", ar: "كونسيرج المطارات الفاخر" },
+    tagline: { en: "Premium Ride", ar: "رحلات فاخرة" },
   },
   nav: {
-    home: { en: "Home", ar: "الرئيسية" },
+    home: { en: "Home", ar: "الصفحة الرئيسة" },
     about: { en: "About", ar: "من نحن" },
+    fleet: { en: "Our fleet", ar: "فئاتنا" },
     services: { en: "Services", ar: "خدماتنا" },
     contact: { en: "Contact", ar: "تواصل معنا" },
-    book: { en: "Book your journey", ar: "احجز رحلتك" },
+    book: { en: "Book now", ar: "احجز الآن" },
   },
   home: {
     heroTitle: {
-      en: "Travel, handled end to end.",
-      ar: "سفرك، مُدار من الباب إلى الباب.",
+      en: "Where luxury takes the road.",
+      ar: "هنا تتجسد الرفاهية في التنقل",
     },
     heroSubtitle: {
-      en: "RTD is a premium airport concierge and door-to-door transportation service in Saudi Arabia. From your home to the aircraft door and onward to your hotel — one team, one seamless journey.",
-      ar: "‏RTD خدمة كونسيرج مطارات ونقل فاخر من الباب إلى الباب في المملكة العربية السعودية. من منزلك إلى باب الطائرة ثم إلى فندقك — فريق واحد ورحلة واحدة سلسة.",
+      en: "RTD Premium Ride is a chauffeured luxury transportation service in Saudi Arabia — executive vehicles, professional chauffeurs, and now complete door-to-door airport journeys.",
+      ar: "‏RTD Premium Ride خدمة نقل فاخر بسائق في المملكة العربية السعودية — مركبات تنفيذية وسائقون محترفون، والآن رحلات مطار كاملة من الباب إلى الباب.",
     },
-    heroCta: { en: "Build your journey", ar: "ابدأ ببناء رحلتك" },
-    heroSecondary: { en: "Explore our services", ar: "استكشف خدماتنا" },
+    heroCta: { en: "Book your journey", ar: "احجز رحلتك" },
+    heroSecondary: { en: "Explore our fleet", ar: "استكشف فئاتنا" },
+    newBadge: {
+      en: "New: door-to-door service — book now ✨",
+      ar: "جديد: خدمة من الباب للباب – احجز الآن ✨",
+    },
     pillars: {
-      title: { en: "Why travellers choose RTD", ar: "لماذا يختار المسافرون RTD" },
+      title: { en: "Why riders choose RTD", ar: "لماذا يختار العملاء RTD" },
       items: [
         {
           title: { en: "Door-to-door, not point-to-point", ar: "من الباب إلى الباب، لا من نقطة إلى نقطة" },
@@ -44,17 +50,17 @@ export const dict = {
           },
         },
         {
-          title: { en: "A tailored offer, every time", ar: "عرض مخصّص في كل مرة" },
+          title: { en: "A class for every occasion", ar: "فئة لكل مناسبة" },
           body: {
-            en: "No fixed menus or hidden fees. Every request receives a personal offer built around your flight, party size and preferences.",
-            ar: "لا قوائم أسعار جاهزة ولا رسوم خفية. كل طلب يحصل على عرض شخصي مبني على رحلتك وعدد المرافقين وتفضيلاتك.",
+            en: "Classic, Executive and Royal classes — chauffeured vehicles matched to the moment, from daily rides to VIP arrivals.",
+            ar: "فئات كلاسك والتنفيذية ورويال — مركبات بسائق تناسب اللحظة، من المشاوير اليومية إلى استقبال كبار الشخصيات.",
           },
         },
         {
-          title: { en: "A fleet that matches the occasion", ar: "أسطول يليق بالمناسبة" },
+          title: { en: "A tailored offer, every time", ar: "عرض مخصّص في كل مرة" },
           body: {
-            en: "Luxury sedans, SUVs and vans, maintained and chauffeured to the standard your journey deserves.",
-            ar: "سيارات سيدان فاخرة ودفع رباعي وفانات، بصيانة وقيادة على المستوى الذي تستحقه رحلتك.",
+            en: "No fixed menus or hidden fees. Every request receives a personal offer built around your trip and preferences.",
+            ar: "لا قوائم أسعار جاهزة ولا رسوم خفية. كل طلب يحصل على عرض شخصي مبني على رحلتك وتفضيلاتك.",
           },
         },
       ],
@@ -67,24 +73,41 @@ export const dict = {
       },
     },
   },
-  about: {
-    title: { en: "About RTD", ar: "عن RTD" },
-    body: [
+  fleet: {
+    title: { en: "Our classes", ar: "فئاتنا" },
+    intro: {
+      en: "Three chauffeured classes, one standard of care. Every vehicle is maintained and presented to the level the occasion deserves.",
+      ar: "ثلاث فئات بسائق، ومستوى عناية واحد. كل مركبة تُصان وتُقدَّم بالمستوى الذي تستحقه المناسبة.",
+    },
+    classes: [
       {
-        en: "RTD was founded on a simple idea: air travel should feel effortless from your front door, not just from the departure gate. We combine airport concierge expertise with premium ground transportation so every stage of the trip is handled by one accountable team.",
-        ar: "تأسست RTD على فكرة بسيطة: السفر الجوي يجب أن يكون سلسًا من باب منزلك، لا من بوابة المغادرة فقط. نجمع بين خبرة كونسيرج المطارات والنقل البري الفاخر ليكون كل جزء من الرحلة بيد فريق واحد مسؤول.",
+        name: { en: "Classic", ar: "فئة كلاسك" },
+        body: {
+          en: "Refined, comfortable sedans for everyday journeys and airport transfers.",
+          ar: "سيارات سيدان أنيقة ومريحة للمشاوير اليومية والتوصيل من وإلى المطار.",
+        },
       },
       {
-        en: "We serve travellers across Saudi Arabia in both Arabic and English, with a philosophy of discretion, punctuality and genuine care — for families, executives, and guests of the Kingdom alike.",
-        ar: "نخدم المسافرين في أنحاء المملكة باللغتين العربية والإنجليزية، وفق فلسفة قوامها الخصوصية والدقة في المواعيد والاهتمام الصادق — للعائلات ورجال الأعمال وضيوف المملكة على حد سواء.",
+        name: { en: "Executive", ar: "الفئة التنفيذية" },
+        body: {
+          en: "Business-grade vehicles and chauffeurs for meetings, delegations and corporate travel.",
+          ar: "مركبات وسائقون بمستوى رجال الأعمال للاجتماعات والوفود ورحلات الشركات.",
+        },
+      },
+      {
+        name: { en: "Royal", ar: "فئة رويال" },
+        body: {
+          en: "Our most exclusive vehicles for VIP arrivals, weddings and state-level occasions.",
+          ar: "أرقى مركباتنا لاستقبال كبار الشخصيات وحفلات الزفاف والمناسبات الرفيعة.",
+        },
       },
     ],
   },
   services: {
-    title: { en: "Our services", ar: "خدماتنا" },
+    title: { en: "Door-to-door journeys", ar: "رحلات من الباب إلى الباب" },
     intro: {
-      en: "Every service below can be added or skipped when you build your journey — you pay only for what your trip needs.",
-      ar: "كل خدمة أدناه يمكن إضافتها أو تخطيها عند بناء رحلتك — لا تدفع إلا مقابل ما تحتاجه رحلتك.",
+      en: "Our newest service: compose a complete airport journey. Every service below can be added or skipped — you pay only for what your trip needs.",
+      ar: "أحدث خدماتنا: صمّم رحلة مطار متكاملة. كل خدمة أدناه يمكن إضافتها أو تخطيها — لا تدفع إلا مقابل ما تحتاجه رحلتك.",
     },
     items: [
       {
@@ -129,21 +152,37 @@ export const dict = {
     },
     packagesCta: { en: "View packages", ar: "استعرض الباقات" },
   },
+  about: {
+    title: { en: "About RTD", ar: "من نحن" },
+    body: [
+      {
+        en: "RTD Premium Ride is a Saudi luxury transportation company built around one belief: getting there should feel as good as arriving. Professional chauffeurs, an immaculate fleet, and service in Arabic and English.",
+        ar: "‏RTD Premium Ride شركة نقل فاخر سعودية قامت على قناعة واحدة: الطريق إلى وجهتك يجب أن يكون بمستوى الوصول إليها. سائقون محترفون، وأسطول بعناية فائقة، وخدمة باللغتين العربية والإنجليزية.",
+      },
+      {
+        en: "With our door-to-door service, that same standard now extends to the entire airport journey — from your home, through the terminal, to your hotel and back.",
+        ar: "ومع خدمتنا من الباب إلى الباب، يمتد هذا المستوى اليوم ليشمل رحلة المطار كاملة — من منزلك، مرورًا بالصالة، وحتى فندقك وبالعكس.",
+      },
+    ],
+  },
   contact: {
     title: { en: "Contact us", ar: "تواصل معنا" },
     intro: {
-      en: "The fastest way to reach us is to submit a journey request — our team responds to every request with a personal offer. You can also track an existing request with its reference number.",
-      ar: "أسرع وسيلة للتواصل معنا هي إرسال طلب رحلة — يرد فريقنا على كل طلب بعرض شخصي. يمكنك أيضًا تتبّع طلبك الحالي برقم المرجع.",
+      en: "Call our unified number, message us on WhatsApp, or submit a journey request online — our team responds to every request with a personal offer.",
+      ar: "اتصل بالرقم الموحد، أو راسلنا عبر واتساب، أو أرسل طلب رحلتك عبر الموقع — يرد فريقنا على كل طلب بعرض شخصي.",
     },
+    phoneLabel: { en: "Unified number", ar: "الرقم الموحد" },
     bookCta: { en: "Start a request", ar: "ابدأ طلبك" },
     trackCta: { en: "Track a request", ar: "تتبّع طلبك" },
-    whatsappNote: {
-      en: "WhatsApp contact details are shared in your booking confirmation.",
-      ar: "تفاصيل التواصل عبر واتساب تصلك ضمن تأكيد الحجز.",
-    },
   },
   footer: {
     rights: { en: "All rights reserved.", ar: "جميع الحقوق محفوظة." },
     booking: { en: "Booking platform", ar: "منصة الحجز" },
   },
+} as const;
+
+/** Company contact & social identity (shared by pages and agent markdown). */
+export const CONTACT = {
+  phone: "920033899",
+  phoneHref: "tel:920033899",
 } as const;

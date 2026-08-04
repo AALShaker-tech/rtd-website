@@ -1,4 +1,5 @@
 import { conciergeUrl } from "@/lib/site";
+import { CONTACT } from "@/i18n/dictionaries";
 
 /**
  * Agent-facing markdown renditions of the public pages, served when a client
@@ -7,11 +8,10 @@ import { conciergeUrl } from "@/lib/site";
  * platform, so every page points agents there.
  */
 
-const bookingBlock = `## Booking
+const bookingBlock = `## Booking & contact
 
-Booking is an interactive flow on the concierge platform:
-
-- Build a journey: ${conciergeUrl("/journey")}
+- Unified phone number: ${CONTACT.phone}
+- Build a door-to-door journey: ${conciergeUrl("/journey")}
 - Ready-made packages: ${conciergeUrl("/packages")}
 - Track a request by reference number: ${conciergeUrl("/status")}
 
@@ -26,39 +26,47 @@ The concierge platform is the machine-readable, transactional surface:
 - Agent auth guide: ${conciergeUrl("/auth.md")}
 `;
 
-const home = `# RTD — Luxury Airport Concierge
+const classesBlock = `## Vehicle classes
 
-RTD is a premium, bilingual (Arabic/English) airport concierge and
-door-to-door transportation company in Saudi Arabia. Clients compose a
-complete travel journey — home pickup → in-airport assistance → arrival
-meet & greet → hotel transfer → return trip — and receive a tailored offer
-for every request. No fixed prices are published.
+- **Classic (فئة كلاسك)** — refined, comfortable sedans for everyday journeys and airport transfers.
+- **Executive (الفئة التنفيذية)** — business-grade vehicles and chauffeurs for meetings, delegations and corporate travel.
+- **Royal (فئة رويال)** — the most exclusive vehicles for VIP arrivals, weddings and state-level occasions.
+`;
 
-## Why RTD
+const home = `# RTD Premium Ride — رحلات فاخرة
 
-- **Door-to-door, not point-to-point** — every stage of the journey handled by one accountable team; each service can be added or skipped.
-- **A tailored offer, every time** — no fixed menus or hidden fees.
-- **A fleet that matches the occasion** — luxury sedans, SUVs and vans, chauffeured.
+RTD Premium Ride is a Saudi chauffeured luxury transportation company
+(Arabic-first, English available). It offers three chauffeured vehicle
+classes — Classic, Executive and Royal — and a door-to-door airport journey
+service: home pickup → in-airport assistance → arrival meet & greet → hotel
+transfer → return trip. Every request receives a tailored offer; no fixed
+prices are published.
+
+${classesBlock}
+${bookingBlock}`;
+
+const about = `# About RTD Premium Ride
+
+RTD Premium Ride is a Saudi luxury transportation company built around one
+belief: getting there should feel as good as arriving. Professional
+chauffeurs, an immaculate fleet, and service in Arabic and English.
+
+With the door-to-door service, that same standard extends to the entire
+airport journey — from home, through the terminal, to the hotel and back.
 
 ${bookingBlock}`;
 
-const about = `# About RTD
+const fleet = `# RTD vehicle classes
 
-RTD was founded on a simple idea: air travel should feel effortless from your
-front door, not just from the departure gate. We combine airport concierge
-expertise with premium ground transportation so every stage of the trip is
-handled by one accountable team.
+Three chauffeured classes, one standard of care.
 
-We serve travellers across Saudi Arabia in Arabic and English, with a
-philosophy of discretion, punctuality and genuine care — for families,
-executives, and guests of the Kingdom alike.
-
+${classesBlock}
 ${bookingBlock}`;
 
-const services = `# RTD services
+const services = `# RTD door-to-door journeys
 
-Every service can be added or skipped when building a journey — clients pay
-only for what the trip needs.
+Compose a complete airport journey. Every service can be added or skipped —
+clients pay only for what the trip needs.
 
 - **Home pickup** — a chauffeured luxury vehicle collects you from your door, timed to your flight.
 - **In-airport assistance** — meet & assist through check-in, baggage and security at departure.
@@ -68,17 +76,18 @@ only for what the trip needs.
 
 ${bookingBlock}`;
 
-const contact = `# Contact RTD
+const contact = `# Contact RTD Premium Ride
 
-The fastest way to reach RTD is to submit a journey request — the team
-responds to every request with a personal offer. WhatsApp contact details are
-shared in the booking confirmation.
+- Unified phone number: ${CONTACT.phone}
+- WhatsApp: available via the number above and in booking confirmations
+- Online: submit a journey request and receive a personal offer
 
 ${bookingBlock}`;
 
 export const AGENT_MARKDOWN: Record<string, { title: string; body: string }> = {
-  "/": { title: "RTD — Luxury Airport Concierge", body: home },
-  "/about": { title: "About RTD", body: about },
-  "/services": { title: "RTD services", body: services },
-  "/contact": { title: "Contact RTD", body: contact },
+  "/": { title: "RTD Premium Ride", body: home },
+  "/about": { title: "About RTD Premium Ride", body: about },
+  "/fleet": { title: "RTD vehicle classes", body: fleet },
+  "/services": { title: "RTD door-to-door journeys", body: services },
+  "/contact": { title: "Contact RTD Premium Ride", body: contact },
 };

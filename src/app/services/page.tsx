@@ -8,7 +8,7 @@ export default function ServicesPage() {
   return (
     <section className="bg-ivory py-20 text-charcoal">
       <div className="luxe-container">
-        <div className="gold-rule mb-6" />
+        <div className="accent-rule mb-6" />
         <h1 className="font-serif text-4xl font-semibold">{pick(t.services.title)}</h1>
         <p className="mt-4 max-w-2xl text-charcoal/70">{pick(t.services.intro)}</p>
         <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -21,7 +21,7 @@ export default function ServicesPage() {
         </div>
         <div className="mt-12 rounded-2xl bg-charcoal-gradient p-8 text-center md:p-10">
           <p className="mx-auto max-w-xl text-white/80">{pick(t.services.packagesNote)}</p>
-          <a href={conciergeUrl("/packages")} className="btn-gold mt-6">
+          <a href={conciergeUrl("/packages")} className="btn-accent mt-6">
             {pick(t.services.packagesCta)}
           </a>
         </div>

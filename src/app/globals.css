@@ -12,14 +12,14 @@
   .luxe-container {
     @apply mx-auto w-full max-w-6xl px-5 md:px-8;
   }
-  .gold-rule {
-    @apply h-0.5 w-14 rounded-full bg-gold-gradient;
+  .accent-rule {
+    @apply h-0.5 w-14 rounded-full bg-accent-gradient;
   }
-  .btn-gold {
-    @apply inline-flex items-center justify-center rounded-full bg-gold-gradient px-7 py-3 text-sm font-semibold text-charcoal-950 shadow-luxe transition hover:brightness-105;
+  .btn-accent {
+    @apply inline-flex items-center justify-center rounded-full bg-accent-gradient px-7 py-3 text-sm font-semibold text-charcoal-950 shadow-luxe transition hover:brightness-105;
   }
   .btn-outline {
-    @apply inline-flex items-center justify-center rounded-full border border-gold/60 px-7 py-3 text-sm font-semibold text-gold-light transition hover:bg-gold/10;
+    @apply inline-flex items-center justify-center rounded-full border border-teal/60 px-7 py-3 text-sm font-semibold text-teal-light transition hover:bg-teal/10;
   }
   .luxe-card {
     @apply rounded-2xl border border-charcoal-100 bg-white shadow-card;

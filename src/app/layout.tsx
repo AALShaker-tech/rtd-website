@@ -11,18 +11,19 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
   title: {
-    default: "RTD — Luxury Airport Concierge | كونسيرج المطارات الفاخر",
-    template: "%s | RTD",
+    default: "RTD Premium Ride — رحلات فاخرة | Luxury Chauffeured Transportation",
+    template: "%s | RTD Premium Ride",
   },
   description:
-    "RTD is a premium airport concierge and door-to-door transportation service in Saudi Arabia. From your home to the aircraft door and onward to your hotel — one seamless journey.",
+    "RTD Premium Ride is a chauffeured luxury transportation service in Saudi Arabia — Classic, Executive and Royal classes, and complete door-to-door airport journeys.",
   robots: isProduction ? undefined : { index: false, follow: false },
 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const cookieStore = await cookies();
   const stored = cookieStore.get("rtd_site_locale")?.value;
-  const initialLocale: Locale = stored === "ar" ? "ar" : "en";
+  // Arabic-first: the brand's primary audience reads Arabic; English is the toggle.
+  const initialLocale: Locale = stored === "en" ? "en" : "ar";
   const dir = initialLocale === "ar" ? "rtl" : "ltr";
 
   return (

@@ -3,7 +3,7 @@ import { NextResponse, type NextRequest } from "next/server";
 /** Public pages that have a markdown rendition for AI agents. Must stay in
  * sync with AGENT_MARKDOWN in src/content/agent/markdown.ts and the matcher
  * below. */
-const MARKDOWN_PATHS = new Set(["/", "/about", "/services", "/contact"]);
+const MARKDOWN_PATHS = new Set(["/", "/about", "/fleet", "/services", "/contact"]);
 
 export function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;
@@ -21,5 +21,5 @@ export function middleware(req: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/", "/about", "/services", "/contact"],
+  matcher: ["/", "/about", "/fleet", "/services", "/contact"],
 };

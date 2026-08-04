@@ -1,9 +1,9 @@
 import type { Config } from "tailwindcss";
 
 /**
- * RTD luxury design system — shared palette with the concierge platform
- * (concierge.rtd.sa) so both properties read as one brand.
- * Base: deep charcoal/black. Accent: soft gold. Surfaces: warm ivory.
+ * RTD Premium Ride design system, from the company's visual identity:
+ * teal/mint accent (logo), deep charcoal base (hero photography), warm
+ * off-white surfaces.
  */
 const config: Config = {
   content: ["./src/**/*.{ts,tsx,mdx}"],
@@ -18,17 +18,17 @@ const config: Config = {
           900: "#141416",
           950: "#0b0b0d",
         },
-        gold: {
-          DEFAULT: "#c9a86a",
-          light: "#e2cd9e",
-          dark: "#a8854a",
-          50: "#fbf7ee",
-          100: "#f3e8cf",
+        teal: {
+          DEFAULT: "#2ec4b6",
+          light: "#7fded4",
+          dark: "#1e9c8f",
+          50: "#effbf9",
+          100: "#d5f4f0",
         },
         ivory: {
-          DEFAULT: "#f7f4ee",
-          warm: "#fbf9f4",
-          deep: "#ede7da",
+          DEFAULT: "#f7f5f0",
+          warm: "#fbfaf6",
+          deep: "#edeae2",
         },
       },
       fontFamily: {
@@ -40,9 +40,9 @@ const config: Config = {
         card: "0 8px 30px -12px rgba(16, 16, 18, 0.18)",
       },
       backgroundImage: {
-        "gold-gradient": "linear-gradient(135deg, #e2cd9e 0%, #c9a86a 45%, #a8854a 100%)",
+        "accent-gradient": "linear-gradient(135deg, #7fded4 0%, #2ec4b6 45%, #1e9c8f 100%)",
         "charcoal-gradient": "linear-gradient(160deg, #1c1c1f 0%, #101012 60%, #0b0b0d 100%)",
-        "hero-glow": "radial-gradient(70% 60% at 70% 20%, rgba(200,163,91,0.18) 0%, rgba(16,16,18,0) 60%)",
+        "hero-glow": "radial-gradient(70% 60% at 70% 20%, rgba(46,196,182,0.16) 0%, rgba(16,16,18,0) 60%)",
       },
     },
   },

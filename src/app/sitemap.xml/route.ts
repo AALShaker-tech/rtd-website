@@ -8,6 +8,7 @@ export const dynamic = "force-dynamic";
 
 const PUBLIC_PATHS: { path: string; priority: number; changefreq: string }[] = [
   { path: "/", priority: 1.0, changefreq: "weekly" },
+  { path: "/fleet", priority: 0.9, changefreq: "monthly" },
   { path: "/services", priority: 0.9, changefreq: "monthly" },
   { path: "/about", priority: 0.7, changefreq: "monthly" },
   { path: "/contact", priority: 0.6, changefreq: "monthly" },

@@ -7,7 +7,7 @@ export default function AboutPage() {
   return (
     <section className="bg-ivory py-20 text-charcoal">
       <div className="luxe-container max-w-3xl">
-        <div className="gold-rule mb-6" />
+        <div className="accent-rule mb-6" />
         <h1 className="font-serif text-4xl font-semibold">{pick(t.about.title)}</h1>
         {t.about.body.map((p, i) => (
           <p key={i} className="mt-6 leading-relaxed text-charcoal/80">
