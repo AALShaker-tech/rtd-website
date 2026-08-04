@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 120" role="img" aria-label="RTD Premium Ride">
+  <!-- Placeholder wordmark. Replace this file (and logo.png if added) with the
+       real RTD Premium Ride logo, keeping the same filename. -->
+  <text x="0" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="700" letter-spacing="4" fill="#2ec4b6">RTD</text>
+  <text x="190" y="52" font-family="system-ui, -apple-system, sans-serif" font-size="26" letter-spacing="6" fill="#7fded4">PREMIUM RIDE</text>
+  <text x="190" y="96" font-family="system-ui, -apple-system, 'Noto Sans Arabic', sans-serif" font-size="30" fill="#7fded4" opacity="0.85">رحلات فاخرة</text>
+</svg>

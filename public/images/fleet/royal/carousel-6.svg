@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Royal — فئة رويال — vehicle photography placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c1c1f"/>
+      <stop offset="1" stop-color="#0b0b0d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1250" cy="180" r="420" fill="#2ec4b6" opacity="0.08"/>
+  <rect x="60" y="60" width="1480" height="780" rx="24" fill="none" stroke="#2ec4b6" stroke-opacity="0.35" stroke-width="3" stroke-dasharray="14 14"/>
+  <text x="800" y="420" text-anchor="middle" font-family="Georgia, serif" font-size="88" fill="#7fded4">Royal — فئة رويال</text>
+  <text x="800" y="500" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" fill="#ffffff" opacity="0.55">vehicle photography placeholder — carousel-6.svg</text>
+  <text x="800" y="560" text-anchor="middle" font-family="system-ui, sans-serif" font-size="26" fill="#2ec4b6" opacity="0.8">swap: public/images/fleet/royal/carousel-6.svg</text>
+</svg>

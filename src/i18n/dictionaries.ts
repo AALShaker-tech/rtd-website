@@ -8,8 +8,8 @@ export interface Bi {
 /**
  * Bilingual copy for the corporate site, aligned with the live rtd.sa
  * branding (RTD Premium Ride): Arabic-first, teal identity, three vehicle
- * classes, unified contact number. Copy still marked as draft where the
- * Durable site's full text hasn't been captured yet.
+ * classes, unified contact number. Fleet-class content lives in
+ * src/content/fleet.ts (migrated from the Durable site).
  */
 export const dict = {
   brand: {
@@ -103,6 +103,11 @@ export const dict = {
       },
     ],
   },
+  fleetClass: {
+    gallery: { en: "Gallery", ar: "معرض الصور" },
+    bookThisClass: { en: "Book this class", ar: "احجز هذه الفئة" },
+    viewClass: { en: "Explore the class", ar: "استكشف الفئة" },
+  },
   services: {
     title: { en: "Door-to-door journeys", ar: "رحلات من الباب إلى الباب" },
     intro: {
@@ -172,8 +177,24 @@ export const dict = {
       ar: "اتصل بالرقم الموحد، أو راسلنا عبر واتساب، أو أرسل طلب رحلتك عبر الموقع — يرد فريقنا على كل طلب بعرض شخصي.",
     },
     phoneLabel: { en: "Unified number", ar: "الرقم الموحد" },
+    whatsappLabel: { en: "WhatsApp", ar: "واتساب" },
+    whatsappCta: { en: "Message us on WhatsApp", ar: "راسلنا عبر واتساب" },
     bookCta: { en: "Start a request", ar: "ابدأ طلبك" },
     trackCta: { en: "Track a request", ar: "تتبّع طلبك" },
+  },
+  legal: {
+    privacyTitle: { en: "Privacy Policy", ar: "سياسة الخصوصية" },
+    termsTitle: { en: "Terms of Service", ar: "الشروط والأحكام" },
+    placeholderBadge: { en: "Being prepared", ar: "قيد الإعداد" },
+    privacyBody: {
+      en: "Our privacy policy is being prepared in line with Saudi Arabia's Personal Data Protection Law (PDPL). It will describe the data we collect through this site and our booking platform — names, phone numbers, emails, company names and trip details — and how we protect it. Until it is published, contact us with any privacy question.",
+      ar: "نعمل حاليًا على إعداد سياسة الخصوصية بما يتوافق مع نظام حماية البيانات الشخصية في المملكة العربية السعودية. ستوضح السياسة البيانات التي نجمعها عبر هذا الموقع ومنصة الحجز — الأسماء وأرقام الهواتف والبريد الإلكتروني وأسماء الشركات وتفاصيل الرحلات — وكيفية حمايتها. حتى صدورها، تواصل معنا لأي استفسار يتعلق بالخصوصية.",
+    },
+    termsBody: {
+      en: "Our terms of service are being prepared and will be published here. For any question about bookings, offers or cancellations in the meantime, please contact us on our unified number.",
+      ar: "نعمل حاليًا على إعداد الشروط والأحكام وستُنشر في هذه الصفحة. لأي استفسار عن الحجوزات أو العروض أو الإلغاء، يرجى التواصل معنا على الرقم الموحد.",
+    },
+    contactUs: { en: "Contact us", ar: "تواصل معنا" },
   },
   footer: {
     rights: { en: "All rights reserved.", ar: "جميع الحقوق محفوظة." },
@@ -185,4 +206,20 @@ export const dict = {
 export const CONTACT = {
   phone: "920033899",
   phoneHref: "tel:920033899",
+  /**
+   * WhatsApp number in international wa.me format. 920033899 is the Saudi
+   * unified number (+966 9200 33899); confirm this is the number registered
+   * with WhatsApp Business before launch and adjust if a mobile is used.
+   */
+  whatsapp: "966920033899",
+  whatsappHref: "https://wa.me/966920033899",
+} as const;
+
+/**
+ * Social profiles. Empty string = not yet provided; components render a
+ * social link only when its URL is filled in.
+ */
+export const SOCIAL = {
+  linkedin: "",
+  instagram: "",
 } as const;

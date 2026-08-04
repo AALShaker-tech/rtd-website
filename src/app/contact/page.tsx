@@ -18,6 +18,14 @@ export default function ContactPage() {
           <a href={CONTACT.phoneHref} dir="ltr" className="mt-2 block font-serif text-3xl font-semibold text-white">
             {CONTACT.phone}
           </a>
+          <a
+            href={CONTACT.whatsappHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-5 inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-2.5 text-sm font-semibold text-white transition hover:brightness-110"
+          >
+            {pick(t.contact.whatsappCta)}
+          </a>
         </div>
 
         <div className="mt-8 flex flex-wrap items-center justify-center gap-4">

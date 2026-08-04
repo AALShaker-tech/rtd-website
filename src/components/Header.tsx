@@ -18,11 +18,9 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-white/10 bg-charcoal-950/90 backdrop-blur">
       <div className="luxe-container flex h-16 items-center justify-between gap-4">
-        <Link href="/" className="flex items-baseline gap-2">
-          <span className="font-serif text-2xl font-bold tracking-wide text-teal">RTD</span>
-          <span className="hidden text-xs uppercase tracking-widest text-teal-light/80 sm:inline">
-            {pick(t.brand.tagline)}
-          </span>
+        <Link href="/" className="flex items-center">
+          {/* eslint-disable-next-line @next/next/no-img-element -- static brand asset, swapped in place */}
+          <img src="/brand/logo.svg" alt={`RTD — ${pick(t.brand.tagline)}`} className="h-9 w-auto" />
         </Link>
         <nav className="hidden items-center gap-6 md:flex">
           {links.map((l) => (

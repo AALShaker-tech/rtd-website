@@ -1,5 +1,6 @@
 import { conciergeUrl } from "@/lib/site";
 import { CONTACT } from "@/i18n/dictionaries";
+import { FLEET_CLASSES } from "@/content/fleet";
 
 /**
  * Agent-facing markdown renditions of the public pages, served when a client
@@ -28,10 +29,23 @@ The concierge platform is the machine-readable, transactional surface:
 
 const classesBlock = `## Vehicle classes
 
-- **Classic (فئة كلاسك)** — refined, comfortable sedans for everyday journeys and airport transfers.
-- **Executive (الفئة التنفيذية)** — business-grade vehicles and chauffeurs for meetings, delegations and corporate travel.
-- **Royal (فئة رويال)** — the most exclusive vehicles for VIP arrivals, weddings and state-level occasions.
+${FLEET_CLASSES.map(
+  (c) => `- **${c.name.en} (${c.name.ar})** — ${c.summary.en} Seats ${c.passengers}. Details: /fleet/${c.slug}`,
+).join("\n")}
 `;
+
+const classPage = (slug: string) => {
+  const c = FLEET_CLASSES.find((x) => x.slug === slug)!;
+  return `# ${c.name.en} class (${c.name.ar})
+
+${c.summary.en}
+
+## Features
+
+${c.features.map((feature) => `- ${feature.en} (${feature.ar})`).join("\n")}
+
+${bookingBlock}`;
+};
 
 const home = `# RTD Premium Ride — رحلات فاخرة
 
@@ -79,7 +93,7 @@ ${bookingBlock}`;
 const contact = `# Contact RTD Premium Ride
 
 - Unified phone number: ${CONTACT.phone}
-- WhatsApp: available via the number above and in booking confirmations
+- WhatsApp: ${CONTACT.whatsappHref}
 - Online: submit a journey request and receive a personal offer
 
 ${bookingBlock}`;
@@ -88,6 +102,9 @@ export const AGENT_MARKDOWN: Record<string, { title: string; body: string }> = {
   "/": { title: "RTD Premium Ride", body: home },
   "/about": { title: "About RTD Premium Ride", body: about },
   "/fleet": { title: "RTD vehicle classes", body: fleet },
+  "/fleet/classic": { title: "RTD Classic class", body: classPage("classic") },
+  "/fleet/executive": { title: "RTD Executive class", body: classPage("executive") },
+  "/fleet/royal": { title: "RTD Royal class", body: classPage("royal") },
   "/services": { title: "RTD door-to-door journeys", body: services },
   "/contact": { title: "Contact RTD Premium Ride", body: contact },
 };

@@ -3,6 +3,7 @@ import { cookies } from "next/headers";
 import { I18nProvider } from "@/i18n/I18nProvider";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { isProduction } from "@/lib/app-env";
 import { siteUrl } from "@/lib/site";
 import type { Locale } from "@/i18n/dictionaries";
@@ -33,6 +34,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           <Header />
           <main className="flex-1">{children}</main>
           <Footer />
+          <WhatsAppButton />
         </I18nProvider>
       </body>
     </html>
