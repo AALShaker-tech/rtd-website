@@ -5,6 +5,7 @@
   "description": "RTD corporate website (rtd.sa) — bilingual, agent-ready",
   "scripts": {
     "dev": "next dev",
+    "image": "node scripts/update-image.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint --max-warnings=0",
@@ -14,6 +15,8 @@
   },
   "dependencies": {
     "clsx": "^2.1.1",
+    "framer-motion": "^13.0.0",
+    "maplibre-gl": "^6.1.0",
     "next": "^15.1.3",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"

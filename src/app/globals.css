@@ -2,30 +2,68 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Heading scale per the Durable theme: Inter Tight 400, lineHeight 1.11.
-   Arabic glyphs fall back to Noto Kufi Arabic / Noto Sans Arabic (loaded in
-   the root layout) since Inter Tight and Open Sans are Latin-only. */
+:root {
+  --bg-black: #000000;
+  --charcoal: #1c1917;
+  --accent-mint: #6ec9be;
+  --cream: #f5efe9;
+}
 
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  @apply bg-sand font-sans text-ink antialiased;
+  @apply bg-night font-sans text-white antialiased;
 }
 
-.prose-rtl p + p {
-  margin-top: 1rem;
+/* Motion is decorative — switch it all off for users who ask. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
-.prose-rtl h2 {
-  @apply mt-8 font-heading text-2xl;
+/* Visible focus for keyboard users, everywhere. */
+:focus-visible {
+  outline: 2px solid var(--accent-mint);
+  outline-offset: 3px;
 }
 
-.prose-rtl img {
-  @apply my-6 h-auto max-w-full rounded-2xl;
-}
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-site px-5 sm:px-8;
+  }
 
-.prose-rtl a {
-  @apply underline underline-offset-4;
+  /* Primary pill: 1px white border, transparent, fills + scales on hover. */
+  .btn-pill {
+    @apply inline-flex items-center justify-center rounded-full border border-white bg-transparent px-8 py-3 text-sm font-medium tracking-headline text-white transition duration-300 hover:scale-[1.03] hover:bg-white hover:text-charcoal;
+  }
+
+  /* Secondary: solid charcoal fill. */
+  .btn-pill-solid {
+    @apply inline-flex items-center justify-center rounded-full bg-charcoal px-8 py-3 text-sm font-medium tracking-headline text-white transition duration-300 hover:scale-[1.03] hover:bg-black;
+  }
+
+  /* Charcoal-outline pill for light (mint / cream) surfaces. */
+  .btn-pill-dark {
+    @apply inline-flex items-center justify-center rounded-full border border-charcoal bg-transparent px-8 py-3 text-sm font-medium tracking-headline text-charcoal transition duration-300 hover:scale-[1.03] hover:bg-charcoal hover:text-white;
+  }
+
+  .eyebrow {
+    @apply inline-block rounded-full border border-mint/60 px-4 py-1 text-xs font-medium tracking-headline text-mint;
+  }
+
+  .h-display {
+    @apply font-bold leading-tight tracking-headline;
+  }
+
+  /* Pill-shaped charcoal form input on dark surfaces. */
+  .input-pill {
+    @apply w-full rounded-full border border-white/10 bg-charcoal px-6 py-3.5 text-sm text-white placeholder:text-white/40;
+  }
 }

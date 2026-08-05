@@ -1,80 +1,62 @@
-# RTD corporate website (rtd.sa)
+# rtd.sa — رتد للنقل الفاخر
 
-Arabic-first (RTL) corporate site for RTD — رتد للنقل الفاخر, the Mercedes-Maybach
-chauffeur service in Riyadh. Rebuilt from the Durable-hosted site as a
-content-driven Next.js app; every page renders from JSON in `content/`, so the
-Durable content model survives without the lock-in. The transactional booking
-app lives separately on Railway (`NEXT_PUBLIC_CONCIERGE_URL` / the booking URL
-in `content/theme.json`).
+Arabic-first, fully-RTL marketing site for a luxury chauffeur-driven van rental
+company in Riyadh. Dark, cinematic design with wave dividers; all copy is
+clearly-marked placeholder text awaiting the client's final content.
 
 ## Stack
 
-Next.js 15 (App Router) · React 19 · Tailwind CSS · TypeScript. No database.
-See [ARCHITECTURE.md](./ARCHITECTURE.md) for the block system.
+Next.js 15 (App Router) · TypeScript · Tailwind CSS · Framer Motion ·
+MapLibre GL · IBM Plex Sans Arabic (next/font).
 
-## Routes
-
-| Route | Old Durable slug | Page |
-| --- | --- | --- |
-| `/` | `/` | الصفحة الرئيسة — hero, fleet, pricing, contact, map |
-| `/executive` | `/vvip` | الفئة التنفيذية |
-| `/royal` | `/new-page-2` | فئة رويال |
-| `/classic` | `/sim-vip` | فئة كلاسك |
-| `/book` | `/new-page-2-2-2` | اختار رحلتك |
-| `/about` | `/new-page` | من نحن |
-| `/privacy-policy` | `/privacy-policy` | placeholder — see below |
-| `/blog`, `/blog/[slug]` | same | 204 posts, populated by extraction |
-
-301 redirects from every old slug are configured in `next.config.mjs`.
-
-## Importing the remaining content from Durable
-
-The core pages are already in `content/pages/`. The blog (204 posts) and all
-media (~510 files, ~943 MB) must be pulled from the live site **before the
-Durable subscription is cancelled** — the CDN URLs die with the account. From
-a machine with normal internet access:
-
-```bash
-node scripts/extract-durable.mjs           # 204 posts -> content/posts/, raw pages -> content/raw/
-node scripts/download-media.mjs --core-only  # brand/home/fleet/blog covers (~226 MB)
-node scripts/download-media.mjs            # (optional) everything incl. inline blog images (~943 MB)
-node scripts/rewrite-images.mjs --dry      # verify the URL -> /media/ rewrite map
-node scripts/rewrite-images.mjs            # apply it to content/
-npm i -D image-size && node scripts/image-sizes.mjs  # dimensions for next/image
-```
-
-Until the media exists locally, components render quiet placeholders instead
-of broken images. Compress before committing the full set, e.g.:
-`npx @squoosh/cli --webp '{"quality":80}' -d public/media public/media/**/*.{jpg,png}`.
-
-### Known content issues carried over from the audit
-
-- **Privacy policy**: the live 2018 text describes a marketplace *mobile app*,
-  not this chauffeur service, and predates Saudi PDPL. The site ships a
-  placeholder; the extraction script archives the original at
-  `content/legal/legacy-privacy-2018.html`. Have a PDPL-compliant policy
-  drafted before launch.
-- **Licensing**: two blog images are unlicensed Getty comps and the favicon is
-  a free-tier Noun Project icon — buy licences or replace before launch.
-- **About page** body copy in `content/pages/about.json` is provisional; swap
-  in the verbatim text from `content/raw/pages/new-page.json` after extraction.
-- Classic/Royal shared the same hero photo on the old site; galleries need
-  Arabic alt text (all alts were null in Durable).
-
-## Development
+## Local setup
 
 ```bash
 npm install
-npm run dev        # http://localhost:3000
-npm run build && npm run lint && npm run typecheck
+cp .env.example .env.local   # fill in values as needed
+npm run dev                  # http://localhost:3000
 ```
 
-Environment variables: see `.env.example` (site URL, environment, concierge
-URL, and Resend keys for the contact form).
+`npm run build` / `npm run typecheck` / `npm run lint` must all pass.
 
-## Agent readiness
+## Environment variables (`.env.example`)
 
-- `robots.txt` with Content-Signal (search=yes, ai-input=yes, ai-train=no)
-- `sitemap.xml` including blog posts
-- Markdown-for-Agents: request any core page with `Accept: text/markdown`
-- `Link` headers on `/` pointing at the concierge API catalog
+| Var | Purpose |
+| --- | --- |
+| `NEXT_PUBLIC_APP_URL` | Public origin — sitemap, robots, OG URLs |
+| `RESEND_API_KEY` | Contact-form delivery via Resend (form 503s without it) |
+| `CONTACT_TO_EMAIL` / `CONTACT_FROM_EMAIL` | Contact-form addressing |
+
+## Where to edit things
+
+| What | Where |
+| --- | --- |
+| Phone, WhatsApp, socials, email, map pin | `src/config/site.ts` |
+| Nav, footer, cookie, CTA labels | `src/content/chrome.ts` |
+| Home copy (hero, sections) | `src/content/home.ts` |
+| **Pricing plans** (4 cards) | `src/content/pricing.ts` |
+| Vehicle classes, features, galleries | `src/content/classes.ts` |
+| **Trips** (9 entries on /trips) | `src/content/trips.ts` |
+| About page blocks | `src/content/about.ts` |
+| Colors / design tokens | `src/app/globals.css` + `tailwind.config.ts` |
+
+Every string is stored as `{ ar, en }` (`src/content/locale.ts`) — the site
+renders Arabic today; switching `locale` scaffolds the bilingual version.
+
+## Pages
+
+`/` (hero, fleet, pricing, corporate contact form, map) ·
+`/executive` `/royal` `/classic` (shared class template) ·
+`/trips` (light theme, filterable trip picker) · `/about` · `/privacy-policy`
+
+## Images
+
+All images in `public/images/` are generated placeholders — see
+[public/images/README.md](public/images/README.md) for the slot list and
+aspect ratios. Replace one with real photography via:
+
+```bash
+npm run image -- <slot> <photo>
+```
+
+Regenerate all placeholders: `node scripts/placeholders.mjs`
