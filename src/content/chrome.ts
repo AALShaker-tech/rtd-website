@@ -13,6 +13,7 @@ export const nav: NavLink[] = [
   { href: "/classic", label: { ar: "الفئة الكلاسيكية", en: "Classic" } },
   { href: "/trips", label: { ar: "الرحلات والأسعار", en: "Trips" } },
   { href: "/about", label: { ar: "من نحن", en: "About" } },
+  { href: "/blog", label: { ar: "المدونة", en: "Blog" } },
 ];
 
 export const chrome = {

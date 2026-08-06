@@ -66,4 +66,28 @@ body {
   .input-pill {
     @apply w-full rounded-full border border-white/10 bg-charcoal px-6 py-3.5 text-sm text-white placeholder:text-white/40;
   }
+
+  /* Blog article body — imported Durable HTML (<h2>/<p>/<img>) on dark bg. */
+  .post-body {
+    @apply text-base leading-8 text-white/85;
+  }
+  .post-body h2 {
+    @apply mt-10 mb-4 text-2xl font-bold text-white;
+  }
+  .post-body h3 {
+    @apply mt-8 mb-3 text-xl font-bold text-white;
+  }
+  .post-body p {
+    @apply mb-5;
+  }
+  .post-body a {
+    @apply text-mint underline underline-offset-4;
+  }
+  .post-body img {
+    @apply my-8 h-auto w-full rounded-3xl;
+  }
+  .post-body ul,
+  .post-body ol {
+    @apply mb-5 ms-6 list-disc space-y-2;
+  }
 }

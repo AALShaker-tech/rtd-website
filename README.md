@@ -1,13 +1,15 @@
 # rtd.sa — رتد للنقل الفاخر
 
 Arabic-first, fully-RTL marketing site for a luxury chauffeur-driven van rental
-company in Riyadh. Dark, cinematic design with wave dividers; all copy is
-clearly-marked placeholder text awaiting the client's final content.
+company in Riyadh. Dark, cinematic design with wave dividers. Replaces the
+Durable-hosted site: all 204 blog posts and the full media library were
+imported from it (see "Imported content" below).
 
 ## Stack
 
 Next.js 15 (App Router) · TypeScript · Tailwind CSS · Framer Motion ·
-MapLibre GL · IBM Plex Sans Arabic (next/font).
+MapLibre GL · IBM Plex Sans Arabic (self-hosted via next/font/local, so
+builds never need to reach Google Fonts).
 
 ## Local setup
 
@@ -47,7 +49,23 @@ renders Arabic today; switching `locale` scaffolds the bilingual version.
 
 `/` (hero, fleet, pricing, corporate contact form, map) ·
 `/executive` `/royal` `/classic` (shared class template) ·
-`/trips` (light theme, filterable trip picker) · `/about` · `/privacy-policy`
+`/trips` (light theme, filterable trip picker) · `/about` · `/privacy-policy` ·
+`/blog` + `/blog/[slug]` (204 imported posts, Arabic)
+
+Old Durable slugs (`/vvip`, `/new-page-2`, `/sim-vip`, `/new-page-2-2-2`,
+`/new-page`) 301 to the new routes via `next.config.mjs`.
+
+## Imported content
+
+- `content/posts/` — 204 blog posts extracted from Durable (Getty stock
+  references stripped; see `scripts/strip-getty.mjs`). Rendered by
+  `src/app/blog/` via `src/lib/posts.ts`.
+- `public/media/` — full media archive (~950 MB) downloaded from Durable
+  before cancellation, with `manifest.json` mapping each file to its original
+  page and role. Blog images serve from here; the hero/card/gallery slots in
+  `public/images/` were filled from these originals.
+- `content/raw/` — verbatim Durable page payloads (reference only).
+- `scripts/extract-durable.mjs` etc. — the import pipeline, kept for the record.
 
 ## Images
 
