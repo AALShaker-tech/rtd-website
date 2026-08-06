@@ -1,38 +1,43 @@
 import type { Metadata } from "next";
-import { cookies } from "next/headers";
-import { I18nProvider } from "@/i18n/I18nProvider";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import { isProduction } from "@/lib/app-env";
-import { siteUrl } from "@/lib/site";
-import type { Locale } from "@/i18n/dictionaries";
+import { WhatsAppFab } from "@/components/WhatsAppFab";
+import { CookieNotice } from "@/components/CookieNotice";
+import { I18nProvider } from "@/i18n/I18nProvider";
+import { getT } from "@/i18n/server";
+import { dirOf } from "@/content/locale";
+import { site } from "@/config/site";
+import { arabicFont } from "./fonts";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl()),
+  metadataBase: new URL(site.url),
   title: {
-    default: "RTD Premium Ride — رحلات فاخرة | Luxury Chauffeured Transportation",
-    template: "%s | RTD Premium Ride",
+    default: `${site.name} — تنقّل فاخر بسائق خاص`,
+    template: `%s | ${site.name}`,
   },
   description:
-    "RTD Premium Ride is a chauffeured luxury transportation service in Saudi Arabia — Classic, Executive and Royal classes, and complete door-to-door airport journeys.",
-  robots: isProduction ? undefined : { index: false, follow: false },
+    "رتد للنقل الفاخر — سيارات مرسيدس مايباخ بسائقين محترفين: توصيل المطار، حجز بالساعة، ورحلات بين المدن.",
+  openGraph: {
+    type: "website",
+    locale: "ar_SA",
+    siteName: site.name,
+    images: [{ url: "/images/og-cover.webp", width: 1200, height: 630 }],
+  },
 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  const cookieStore = await cookies();
-  const stored = cookieStore.get("rtd_site_locale")?.value;
-  // Arabic-first: the brand's primary audience reads Arabic; English is the toggle.
-  const initialLocale: Locale = stored === "en" ? "en" : "ar";
-  const dir = initialLocale === "ar" ? "rtl" : "ltr";
+  const { locale } = await getT();
 
   return (
-    <html lang={initialLocale} dir={dir}>
-      <body className="flex min-h-screen flex-col bg-charcoal-950 font-sans text-white antialiased">
-        <I18nProvider initialLocale={initialLocale}>
+    <html lang={locale} dir={dirOf(locale)} className={arabicFont.variable} suppressHydrationWarning>
+      <body className="flex min-h-screen flex-col">
+        <I18nProvider initialLocale={locale}>
           <Header />
           <main className="flex-1">{children}</main>
           <Footer />
+          <WhatsAppFab />
+          <CookieNotice />
         </I18nProvider>
       </body>
     </html>

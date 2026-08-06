@@ -1,48 +1,80 @@
-# RTD corporate website (rtd.sa)
+# rtd.sa — رتد للنقل الفاخر
 
-Bilingual (Arabic/English) corporate site for RTD, the luxury airport concierge
-and door-to-door transportation company. Replaces the previous Durable-hosted
-site. The transactional booking platform lives separately at
-concierge.rtd.sa ([AALShaker-tech/rtd](https://github.com/AALShaker-tech/rtd)).
+Arabic-first, fully-RTL marketing site for a luxury chauffeur-driven van rental
+company in Riyadh. Dark, cinematic design with wave dividers. Replaces the
+Durable-hosted site: all 204 blog posts and the full media library were
+imported from it (see "Imported content" below).
 
 ## Stack
 
-Next.js 15 (App Router) · React 19 · Tailwind CSS · TypeScript. No database.
-Shares the concierge platform's design tokens (charcoal/gold/ivory) and i18n
-pattern (client-side locale toggle with RTL support).
+Next.js 15 (App Router) · TypeScript · Tailwind CSS · Framer Motion ·
+MapLibre GL · IBM Plex Sans Arabic (self-hosted via next/font/local, so
+builds never need to reach Google Fonts).
 
-## Pages
-
-`/` (home) · `/about` · `/services` · `/contact` — all bilingual, RTL-aware.
-Booking CTAs link to the concierge platform (`NEXT_PUBLIC_CONCIERGE_URL`).
-
-## Agent readiness (built in from day one)
-
-- `/robots.txt` — RFC 9309 + AI-crawler rules + Content Signals
-  (`search=yes, ai-input=yes, ai-train=no`); `Disallow: /` off-production.
-- `/sitemap.xml` — canonical pages; empty off-production.
-- Markdown for Agents — `Accept: text/markdown` on any public page returns a
-  markdown rendition (`text/markdown` + `x-markdown-tokens`).
-- Homepage `Link` headers (RFC 8288) point agents to the concierge platform's
-  API catalog, OpenAPI description and docs.
-
-DNS-level discovery (DNS-AID records, DNSSEC) is configured at the DNS host —
-see `docs/AGENT_DISCOVERY.md` in the concierge repo.
-
-## Development
+## Local setup
 
 ```bash
 npm install
-npm run dev        # http://localhost:3000
-npm run typecheck && npm run lint
-npm run build && npm run start
+cp .env.example .env.local   # fill in values as needed
+npm run dev                  # http://localhost:3000
 ```
 
-## Deployment (Railway)
+`npm run build` / `npm run typecheck` / `npm run lint` must all pass.
 
-1. Create a Railway service from this repo.
-2. Set `NEXT_PUBLIC_APP_URL=https://rtd.sa`, `NEXT_PUBLIC_APP_ENV=production`,
-   `NEXT_PUBLIC_CONCIERGE_URL=https://concierge.rtd.sa`.
-3. Add the custom domain `rtd.sa` (and `www.rtd.sa`) in Railway → Networking,
-   then point DNS at the target Railway shows (apex needs ALIAS/flattening —
-   e.g. Cloudflare — or serve on `www` and redirect the apex).
+## Environment variables (`.env.example`)
+
+| Var | Purpose |
+| --- | --- |
+| `NEXT_PUBLIC_APP_URL` | Public origin — sitemap, robots, OG URLs |
+| `RESEND_API_KEY` | Contact-form delivery via Resend (form 503s without it) |
+| `CONTACT_TO_EMAIL` / `CONTACT_FROM_EMAIL` | Contact-form addressing |
+
+## Where to edit things
+
+| What | Where |
+| --- | --- |
+| Phone, WhatsApp, socials, email, map pin | `src/config/site.ts` |
+| Nav, footer, cookie, CTA labels | `src/content/chrome.ts` |
+| Home copy (hero, sections) | `src/content/home.ts` |
+| **Pricing plans** (4 cards) | `src/content/pricing.ts` |
+| Vehicle classes, features, galleries | `src/content/classes.ts` |
+| **Trips** (9 entries on /trips) | `src/content/trips.ts` |
+| About page blocks | `src/content/about.ts` |
+| Colors / design tokens | `src/app/globals.css` + `tailwind.config.ts` |
+
+Every string is stored as `{ ar, en }` (`src/content/locale.ts`) — the site
+renders Arabic today; switching `locale` scaffolds the bilingual version.
+
+## Pages
+
+`/` (hero, fleet, pricing, corporate contact form, map) ·
+`/executive` `/royal` `/classic` (shared class template) ·
+`/trips` (light theme, filterable trip picker) · `/about` · `/privacy-policy` ·
+`/blog` + `/blog/[slug]` (204 imported posts, Arabic)
+
+Old Durable slugs (`/vvip`, `/new-page-2`, `/sim-vip`, `/new-page-2-2-2`,
+`/new-page`) 301 to the new routes via `next.config.mjs`.
+
+## Imported content
+
+- `content/posts/` — 204 blog posts extracted from Durable (Getty stock
+  references stripped; see `scripts/strip-getty.mjs`). Rendered by
+  `src/app/blog/` via `src/lib/posts.ts`.
+- `public/media/` — full media archive (~950 MB) downloaded from Durable
+  before cancellation, with `manifest.json` mapping each file to its original
+  page and role. Blog images serve from here; the hero/card/gallery slots in
+  `public/images/` were filled from these originals.
+- `content/raw/` — verbatim Durable page payloads (reference only).
+- `scripts/extract-durable.mjs` etc. — the import pipeline, kept for the record.
+
+## Images
+
+All images in `public/images/` are generated placeholders — see
+[public/images/README.md](public/images/README.md) for the slot list and
+aspect ratios. Replace one with real photography via:
+
+```bash
+npm run image -- <slot> <photo>
+```
+
+Regenerate all placeholders: `node scripts/placeholders.mjs`

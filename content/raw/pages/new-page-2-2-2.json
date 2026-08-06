@@ -1,0 +1,62 @@
+{
+  "path": "/new-page-2-2-2",
+  "label": "اختار رحلتك",
+  "seo": {
+    "title": "Luxury Mercedes-Maybach Van Rentals | RTD Saudi Exclusive",
+    "description": "Discover our luxurious Mercedes-Maybach vans for hire at RTD in Saudi Arabia. Enjoy fixed pricing for airport transfers and hourly rentals. Contact us to book now!",
+    "keywords": "luxurious vans for hire,Mercedes-Maybach van rental,RTD Saudi Arabia,airport transfer service Saudi Arabia,Saudi luxury van hire,RTD van hire services,Maybach van rental Saudi Arabia,premium travel experience Saudi Arabia,van hire for airport transfer,luxury van rental fixed pricing,RTD contact information,RTD about us,high-quality van services Saudi Arabia,Saudis choosing luxury travel,RTD premium van hire,exclusive van rentals Saudi Arabia,hire Mercedes-Maybach van Saudi,RTD services overview,RTD van rentals contact,attractive van hire Saudi Arabia",
+    "headCode": "",
+    "footerCode": "",
+    "Image": {
+      "_id": "67a08ef6bb2fbe13a6ff62e9",
+      "type": "getty",
+      "preview": "https://media.gettyimages.com/id/2188492299/photo/img_5483-sunrise-from-a-ferry-boat.jpg?b=1&s=2048x2048&w=0&k=20&c=wnhOgSFOUBcNlZfhZ5weTjfHInXgJNQmtC-xbTA8WFM=",
+      "Business": "6738d68d4ecb32146bcaec36",
+      "createdAt": "2025-02-03T09:40:06.262Z",
+      "download": "2188492299",
+      "description": "IMG_5483 Sunrise from a ferry boat",
+      "brandingToWebsite": false,
+      "url": "https://cdn.durable.co/getty/7z0s7Gcw0X81GziPVmn8RG9eaBIuPSyPov9E23go0I8siUllOVuuS9AHvifWe4xv.jpeg",
+      "__v": 0
+    }
+  },
+  "blocks": [
+    {
+      "WebsiteBlock": {
+        "_id": "651dae6214e53cf55a4692e8",
+        "type": "real-estate-listings",
+        "name": "Real estate listings",
+        "source": "common-ninja",
+        "previewUrl": "https://website-assets.commoninja.com/distribution/1695282095630_real-estate-catalog-icon.png",
+        "externalId": "fdc1cbb1-72d4-448e-a593-e5614a36047f",
+        "category": "section",
+        "order": 103,
+        "taxonomy": "section",
+        "categories": [
+          "external"
+        ]
+      },
+      "type": "real-estate-listings",
+      "idx": 1,
+      "embedCode": {
+        "html": "<div class=\"commonninja_component pid-2b8460a5-3732-4016-a8fa-7dbee71c4024\"></div>",
+        "script": "<script src=\"https://cdn.commoninja.com/sdk/latest/commonninja.js\" defer></script>"
+      },
+      "externalId": "2b8460a5-3732-4016-a8fa-7dbee71c4024",
+      "layers": {
+        "image": {
+          "enabled": false
+        },
+        "palette": "custom",
+        "overlay": {
+          "type": "solid",
+          "color1": "#FFFFFF"
+        },
+        "foreground": {
+          "accent": "#FFCC00"
+        }
+      },
+      "logging": []
+    }
+  ]
+}

@@ -1,62 +1,31 @@
 "use client";
 
-import { createContext, useCallback, useContext, useEffect, useState } from "react";
-import { dict, type Locale } from "./dictionaries";
+import { createContext, useContext, useState, type ReactNode } from "react";
+import { useRouter } from "next/navigation";
+import { dirOf, LOCALE_COOKIE, tr, type L, type Locale } from "@/content/locale";
 
-interface I18nContextValue {
+interface I18n {
   locale: Locale;
-  dir: "rtl" | "ltr";
-  setLocale: (l: Locale) => void;
+  t: (s: L) => string;
   toggle: () => void;
-  /** Pick a bilingual value. */
-  pick: (node: { en: string; ar: string }) => string;
-  t: typeof dict;
 }
 
-const I18nContext = createContext<I18nContextValue | null>(null);
+const Ctx = createContext<I18n>({ locale: "ar", t: (s) => s.ar, toggle: () => {} });
 
-const STORAGE_KEY = "rtd_site_locale";
+export function I18nProvider({ initialLocale, children }: { initialLocale: Locale; children: ReactNode }) {
+  const [locale, setLocale] = useState<Locale>(initialLocale);
+  const router = useRouter();
 
-export function I18nProvider({
-  initialLocale = "en",
-  children,
-}: {
-  initialLocale?: Locale;
-  children: React.ReactNode;
-}) {
-  const [locale, setLocaleState] = useState<Locale>(initialLocale);
+  const toggle = () => {
+    const next: Locale = locale === "ar" ? "en" : "ar";
+    setLocale(next);
+    document.cookie = `${LOCALE_COOKIE}=${next};path=/;max-age=31536000;samesite=lax`;
+    document.documentElement.lang = next;
+    document.documentElement.dir = dirOf(next);
+    router.refresh(); // re-render server components with the new cookie
+  };
 
-  // Hydrate from storage / cookie on the client.
-  useEffect(() => {
-    const stored = (localStorage.getItem(STORAGE_KEY) as Locale | null) ?? null;
-    if (stored && stored !== locale) setLocaleState(stored);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
-  useEffect(() => {
-    const dir = locale === "ar" ? "rtl" : "ltr";
-    document.documentElement.lang = locale;
-    document.documentElement.dir = dir;
-    localStorage.setItem(STORAGE_KEY, locale);
-    // Language preference is fine to keep for ~30 days (booking draft is short-lived).
-    document.cookie = `${STORAGE_KEY}=${locale}; path=/; max-age=2592000; samesite=lax`;
-  }, [locale]);
-
-  const setLocale = useCallback((l: Locale) => setLocaleState(l), []);
-  const toggle = useCallback(() => setLocaleState((p) => (p === "en" ? "ar" : "en")), []);
-  const pick = useCallback((node: { en: string; ar: string }) => node[locale], [locale]);
-
-  return (
-    <I18nContext.Provider
-      value={{ locale, dir: locale === "ar" ? "rtl" : "ltr", setLocale, toggle, pick, t: dict }}
-    >
-      {children}
-    </I18nContext.Provider>
-  );
+  return <Ctx.Provider value={{ locale, t: (s) => tr(locale, s), toggle }}>{children}</Ctx.Provider>;
 }
 
-export function useI18n(): I18nContextValue {
-  const ctx = useContext(I18nContext);
-  if (!ctx) throw new Error("useI18n must be used within I18nProvider");
-  return ctx;
-}
+export const useI18n = () => useContext(Ctx);

@@ -1,0 +1,426 @@
+{
+  "path": "/new-page-2",
+  "label": "فئة رويال",
+  "seo": {
+    "title": "Luxury Mercedes-Maybach Van Rentals in Saudi Arabia",
+    "description": "Experience luxurious transport with RTD in Saudi Arabia. Fixed pricing, airport transfers, hourly rentals. Contact us for premium Mercedes-Maybach vans. Book now!",
+    "keywords": "luxurious Mercedes-Maybach van hire, Mercedes-Maybach van rental, premium van service Saudi Arabia, Mercedes airport transfers, hourly van rental Saudi Arabia, luxury travel Saudi Arabia, high-quality van hire, RTD van services, fixed price van transfers, private van hire Saudi Arabia, luxury vehicle hire Saudi Arabia, RTD luxury travel, exclusive van rental, luxury transportation services, Saudi Arabia van hire, Mercedes rental Saudi Arabia, comfortable van hire, premium van rentals, RTD contact information, RTD services overview, visual appeal van hire, high-end van rental company, chauffeured van service.",
+    "headCode": "",
+    "footerCode": "",
+    "Image": null
+  },
+  "blocks": [
+    {
+      "_id": "6770f32bb891d391a989b592",
+      "WebsiteBlock": {
+        "_id": "663520431de5b0b9ffa29412",
+        "type": "plain-text",
+        "name": "Header text",
+        "source": "durable",
+        "category": "section",
+        "order": 6,
+        "taxonomy": "section",
+        "categories": [
+          "content"
+        ]
+      },
+      "logging": [],
+      "type": "plain-text",
+      "idx": 1,
+      "headline": "رويال",
+      "content": "",
+      "layers": {
+        "image": {
+          "enabled": false
+        },
+        "overlay": {
+          "type": "solid",
+          "direction": null
+        },
+        "palette": "color2"
+      },
+      "spacing": {
+        "minHeight": "min-h-60",
+        "top": "small",
+        "bottom": "medium"
+      },
+      "align": "right",
+      "orientation": "vertical",
+      "bodyTextStyle": "lg",
+      "buttons": {
+        "enabled": true,
+        "items": [
+          {
+            "label": "انتنقل للمزايا ",
+            "type": "section",
+            "link": "678cb9f25a92e06a1fc4ffa0",
+            "style": {
+              "name": "custom",
+              "type": "solid",
+              "cornerRadius": 8,
+              "size": "md"
+            }
+          }
+        ]
+      },
+      "headingTextStyle": "xl"
+    },
+    {
+      "_id": "6770f32bb891d391a989b591",
+      "WebsiteBlock": {
+        "_id": "636a8bd7d93036eeb4ed4c6b",
+        "type": "image",
+        "name": "Image",
+        "source": "durable",
+        "category": "section",
+        "order": 9,
+        "taxonomy": "section",
+        "categories": [
+          "image"
+        ]
+      },
+      "logging": [],
+      "type": "image",
+      "idx": 2,
+      "imageFit": "cover",
+      "fullWidth": false,
+      "aspectRatio": "16:9",
+      "spacing": {
+        "minHeight": "min-h-60",
+        "top": "medium",
+        "bottom": "medium"
+      },
+      "layers": {
+        "image": {
+          "enabled": true,
+          "media": {
+            "_id": "6739b7e93e1064cefad1ec92",
+            "url": "/media/shared/clNMHszubv8t-CrXYtm2S.png",
+            "author": "",
+            "authorLink": "",
+            "type": "library"
+          },
+          "opacity": 22,
+          "altText": "Luxury black minivan on a road with red interior seats, chrome grille and accents."
+        },
+        "overlay": {
+          "type": "solid",
+          "direction": null
+        },
+        "palette": "color4"
+      },
+      "media": {
+        "_id": "6739b7e93e1064cefad1ec92",
+        "url": "/media/shared/clNMHszubv8t-CrXYtm2S.png",
+        "author": "",
+        "authorLink": "",
+        "type": "library"
+      },
+      "altText": "",
+      "imagePositionX": "35%",
+      "imagePositionY": "75%",
+      "cornerRadius": "no-rounded"
+    },
+    {
+      "_id": "678cb9f25a92e06a1fc4ffa0",
+      "WebsiteBlock": {
+        "_id": "629f98a1eb0b4972268051a6",
+        "type": "list",
+        "name": "List",
+        "source": "durable",
+        "category": "section",
+        "order": 10,
+        "taxonomy": "section",
+        "categories": [
+          "services"
+        ]
+      },
+      "logging": [],
+      "type": "service-list",
+      "idx": 3,
+      "items": [
+        {
+          "title": "كراسي متحركة",
+          "content": "",
+          "idx": 0,
+          "button": {
+            "label": "More info",
+            "type": "url",
+            "link": "#"
+          },
+          "image": {
+            "_id": "678cb9dd03e70ffce5025112",
+            "author": "Kelly",
+            "authorLink": "https://unsplash.com/@kellysikkema?utm_source=Durable.co&utm_medium=referral",
+            "type": "unsplash",
+            "preview": "/media/shared/photo-1532630571098-79a3d222b00d.jpg?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyNjI5NjF8MHwxfHNlYXJjaHwxfHxwbGFjZWhvbGRlcnxlbnwwfHx8fDE3MzcyMzk0NDh8MA&ixlib=rb-4.0.3&q=80&w=1080",
+            "url": "/media/shared/photo-1532630571098-79a3d222b00d.jpg?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyNjI5NjF8MHwxfHNlYXJjaHwxfHxwbGFjZWhvbGRlcnxlbnwwfHx8fDE3MzcyMzk0NDh8MA&ixlib=rb-4.0.3&q=80&w=1080",
+            "Business": "6738d68d4ecb32146bcaec36",
+            "createdAt": "2025-01-19T08:37:49.369Z",
+            "download": "https://api.unsplash.com/photos/VyUdiYH5tiY/download?ixid=M3wyNjI5NjF8MHwxfHNlYXJjaHwxfHxwbGFjZWhvbGRlcnxlbnwwfHx8fDE3MzcyMzk0NDh8MA",
+            "description": "rectangular brown cover",
+            "brandingToWebsite": false,
+            "__v": 0,
+            "id": "678cb9dd03e70ffce5025112"
+          },
+          "imageAltText": "rectangular brown cover"
+        },
+        {
+          "title": "إضاءات محيطية",
+          "content": "",
+          "idx": 1,
+          "button": {
+            "label": "More info",
+            "type": "url",
+            "link": "#"
+          },
+          "image": {
+            "_id": "678cb9dd03e70ffce5025112",
+            "author": "Kelly",
+            "authorLink": "https://unsplash.com/@kellysikkema?utm_source=Durable.co&utm_medium=referral",
+            "type": "unsplash",
+            "preview": "/media/shared/photo-1532630571098-79a3d222b00d.jpg?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyNjI5NjF8MHwxfHNlYXJjaHwxfHxwbGFjZWhvbGRlcnxlbnwwfHx8fDE3MzcyMzk0NDh8MA&ixlib=rb-4.0.3&q=80&w=1080",
+            "url": "/media/shared/photo-1532630571098-79a3d222b00d.jpg?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyNjI5NjF8MHwxfHNlYXJjaHwxfHxwbGFjZWhvbGRlcnxlbnwwfHx8fDE3MzcyMzk0NDh8MA&ixlib=rb-4.0.3&q=80&w=1080",
+            "Business": "6738d68d4ecb32146bcaec36",
+            "createdAt": "2025-01-19T08:37:49.369Z",
+            "download": "https://api.unsplash.com/photos/VyUdiYH5tiY/download?ixid=M3wyNjI5NjF8MHwxfHNlYXJjaHwxfHxwbGFjZWhvbGRlcnxlbnwwfHx8fDE3MzcyMzk0NDh8MA",
+            "description": "rectangular brown cover",
+            "brandingToWebsite": false,
+            "__v": 0
+          },
+          "imageAltText": "rectangular brown cover"
+        },
+        {
+          "title": "طاولات عمل / شاشة تحكم",
+          "content": "",
+          "idx": 2,
+          "button": {
+            "label": "More info",
+            "type": "url",
+            "link": "#"
+          },
+          "image": {
+            "_id": "678cb9dd03e70ffce5025112",
+            "author": "Kelly",
+            "authorLink": "https://unsplash.com/@kellysikkema?utm_source=Durable.co&utm_medium=referral",
+            "type": "unsplash",
+            "preview": "/media/shared/photo-1532630571098-79a3d222b00d.jpg?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyNjI5NjF8MHwxfHNlYXJjaHwxfHxwbGFjZWhvbGRlcnxlbnwwfHx8fDE3MzcyMzk0NDh8MA&ixlib=rb-4.0.3&q=80&w=1080",
+            "url": "/media/shared/photo-1532630571098-79a3d222b00d.jpg?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wyNjI5NjF8MHwxfHNlYXJjaHwxfHxwbGFjZWhvbGRlcnxlbnwwfHx8fDE3MzcyMzk0NDh8MA&ixlib=rb-4.0.3&q=80&w=1080",
+            "Business": "6738d68d4ecb32146bcaec36",
+            "createdAt": "2025-01-19T08:37:49.369Z",
+            "download": "https://api.unsplash.com/photos/VyUdiYH5tiY/download?ixid=M3wyNjI5NjF8MHwxfHNlYXJjaHwxfHxwbGFjZWhvbGRlcnxlbnwwfHx8fDE3MzcyMzk0NDh8MA",
+            "description": "rectangular brown cover",
+            "brandingToWebsite": false,
+            "__v": 0
+          },
+          "imageAltText": "rectangular brown cover"
+        },
+        {
+          "image": null,
+          "imageAltText": "",
+          "title": "( 5 ) عدد الركاب",
+          "content": "",
+          "icon": null,
+          "button": null
+        },
+        {
+          "image": null,
+          "imageAltText": "",
+          "title": "شاحن لاسلكي",
+          "content": "",
+          "icon": null,
+          "button": null
+        },
+        {
+          "image": null,
+          "imageAltText": "",
+          "title": "TYBC &USB مداخل",
+          "content": "",
+          "icon": null,
+          "button": null
+        },
+        {
+          "image": null,
+          "imageAltText": "",
+          "title": "مداخل شاحن كهرباء",
+          "content": "",
+          "icon": null,
+          "button": null
+        },
+        {
+          "image": null,
+          "imageAltText": "",
+          "title": "ستائر",
+          "content": "",
+          "icon": null,
+          "button": null
+        },
+        {
+          "image": null,
+          "imageAltText": "",
+          "title": " مساج / تدفئة وتبريد",
+          "content": "",
+          "icon": null,
+          "button": null
+        }
+      ],
+      "showImage": false,
+      "showIcon": false,
+      "showHeading": true,
+      "showContent": false,
+      "showButton": false,
+      "headline": "   تتميز فئة الرويال ",
+      "cornerRadius": "medium",
+      "layers": {
+        "image": {
+          "enabled": false
+        },
+        "overlay": {
+          "type": "solid",
+          "direction": null
+        },
+        "palette": "color2"
+      },
+      "spacing": {
+        "minHeight": "min-h-screen",
+        "top": "medium",
+        "bottom": "none"
+      },
+      "align": "right",
+      "imageFit": "cover",
+      "aspectRatio": "3:2",
+      "itemsSize": "small",
+      "textSettings": {
+        "position": "below",
+        "background": {
+          "color": "#000000",
+          "amount": 80
+        }
+      },
+      "tagline": "",
+      "content": "...فئة الاعمال ",
+      "listStyleType": "default",
+      "taglineStyle": "text",
+      "iconSize": "w-12 h-12",
+      "showSteps": false,
+      "headingTextStyle": "xl",
+      "bodyTextStyle": "lg",
+      "animation": {
+        "type": "fadeIn",
+        "speed": "medium"
+      },
+      "verticalAlign": "center"
+    },
+    {
+      "_id": "6770f32bb891d391a989b593",
+      "WebsiteBlock": {
+        "_id": "6570a3062a78964a11c21581",
+        "type": "image-carousel",
+        "name": "Image carousel",
+        "source": "durable",
+        "category": "section",
+        "order": 7,
+        "taxonomy": "section",
+        "categories": [
+          "image"
+        ]
+      },
+      "logging": [],
+      "type": "image-carousel",
+      "idx": 4,
+      "headline": "",
+      "cornerRadius": "default",
+      "layers": {
+        "image": {
+          "enabled": false
+        },
+        "overlay": {
+          "type": "solid",
+          "direction": null
+        },
+        "palette": "color4"
+      },
+      "spacing": {
+        "minHeight": "min-h-60",
+        "top": "small",
+        "bottom": "small"
+      },
+      "align": "center",
+      "aspectRatio": "16:9",
+      "pictures": [
+        {
+          "idx": 0,
+          "media": {
+            "_id": "677d04bda4ac2644051af878",
+            "url": "/media/shared/3bn4hXsNDSXV-lc5y0hZe.jpg",
+            "author": "",
+            "authorLink": "",
+            "type": "library"
+          },
+          "altText": ""
+        },
+        {
+          "idx": 1,
+          "media": {
+            "_id": "677d034e20e1ceee2a035e0f",
+            "url": "/media/shared/34EeZroEdKRK-n6hS0Qsp.jpg",
+            "author": "",
+            "authorLink": "",
+            "type": "library"
+          },
+          "altText": ""
+        },
+        {
+          "idx": 2,
+          "media": {
+            "_id": "677e723746ea1235036900f8",
+            "url": "/media/shared/16XwK2H45ebh-kQXCgEQe.jpg",
+            "author": "",
+            "authorLink": "",
+            "type": "library"
+          },
+          "altText": ""
+        },
+        {
+          "idx": 3,
+          "media": {
+            "_id": "677d056f20e1ceee2a046a6d",
+            "url": "/media/shared/3aoAgaWkNu0O-X3ITGGNH.jpg",
+            "author": "",
+            "authorLink": "",
+            "type": "library"
+          },
+          "altText": ""
+        },
+        {
+          "idx": 4,
+          "media": {
+            "_id": "677d024da4ac2644051adb05",
+            "url": "/media/shared/24ZDkUuWedw2-R0h2dLfG.jpg",
+            "author": "",
+            "authorLink": "",
+            "type": "library"
+          },
+          "altText": ""
+        },
+        {
+          "idx": 5,
+          "media": {
+            "_id": "677e71d717770f9b78015cb5",
+            "url": "/media/shared/2e0waxvAP1vf-Ga6tpXdY.jpg",
+            "author": "",
+            "authorLink": "",
+            "type": "library"
+          },
+          "altText": ""
+        }
+      ],
+      "divider": "curveDown",
+      "border": {
+        "type": "solid",
+        "color": "#6dc7be",
+        "width": "10"
+      }
+    }
+  ]
+}

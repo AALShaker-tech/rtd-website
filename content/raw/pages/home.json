@@ -1,0 +1,613 @@
+{
+  "path": "/",
+  "label": "الصفحة الرئيسة",
+  "seo": {
+    "title": "Luxurious Mercedes-Maybach Van Rentals | RTD Riyadh",
+    "description": "Experience the luxury of Mercedes-Maybach with RTD in Riyadh. Fixed pricing for airport transfers and hourly rentals. Contact us for premium service and inquiries.",
+    "keywords": "luxury van hire,Mercedes-Maybach rental,Riyadh luxury transport,premium van service,RTD in Riyadh,airport transfer van,chauffeur service Riyadh,luxury airport transfer,Riyadh van rental,high-end van hire,hourly van rental,Mercedes van hire,chauffeur-driven van,luxury van for hire,Riyadh Maybach rental,contact RTD Riyadh,book luxury van,exclusive van rental,RTD contact information,Mercedes van rental prices",
+    "headCode": "",
+    "footerCode": "",
+    "Image": null
+  },
+  "blocks": [
+    {
+      "_id": "674d7d8eaf2db9c4404cb2e3",
+      "WebsiteBlock": {
+        "_id": "629f98a1eb0b4972268051a1",
+        "type": "banner",
+        "name": "Banner",
+        "source": "durable",
+        "category": "section",
+        "order": 1,
+        "taxonomy": "section",
+        "categories": [
+          "banner"
+        ]
+      },
+      "logging": [],
+      "type": "banner",
+      "idx": 1,
+      "headline": "هنا تتجسد الرفاهية في التنقل",
+      "layers": {
+        "palette": "custom",
+        "overlay": {
+          "type": "solid",
+          "direction": null,
+          "color2": "#6dc7be",
+          "color1": "#000000"
+        },
+        "image": {
+          "enabled": true,
+          "opacity": 22,
+          "media": {
+            "_id": "676bb8c86bcb2dff463be982",
+            "author": "",
+            "authorLink": "",
+            "type": "library",
+            "url": "/media/home/backgrounds/17N3j27Xs2p0-WC4W6goY.jpg",
+            "key": "covers/17N3j27Xs2p0Ouer4yEpC7WGxnMKK8irQEa2xOXEbPBoQcYPDlr1MBZNWC4W6goY.jpg",
+            "Business": "6738d68d4ecb32146bcaec36",
+            "createdAt": "2024-12-25T07:48:24.404Z",
+            "brandingToWebsite": false,
+            "__v": 0,
+            "id": "676bb8c86bcb2dff463be982"
+          },
+          "positionX": "20%",
+          "positionY": "55%",
+          "blur": "none"
+        },
+        "foreground": {
+          "accent": "#1E1A1A"
+        }
+      },
+      "spacing": {
+        "minHeight": "min-h-60",
+        "top": "medium",
+        "bottom": "medium"
+      },
+      "align": "right",
+      "verticalAlign": "bottom",
+      "combineWithHeader": true,
+      "headingTextStyle": "lg",
+      "image": {
+        "enabled": false,
+        "align": "right",
+        "imageFit": "cover",
+        "cornerRadius": "default",
+        "aspectRatio": "16:9",
+        "borderless": true,
+        "media": {
+          "_id": "6738d68e4ecb32146bcaec53",
+          "type": "getty",
+          "preview": "https://media.gettyimages.com/id/1899789807/photo/a-black-metallic-colored-maybach-mercedes-benz-gls-600-suv-and-a-luxury-home-in-houston-texas.jpg?b=1&s=2048x2048&w=0&k=20&c=MFrdYqX4R3vrOJe-MVWijvuPi6RiiwkcXgupIYq2r-E=",
+          "url": "/media/home/aTtdArFisN7S-qxNK79A.jpeg",
+          "Business": "6738d68d4ecb32146bcaec36",
+          "createdAt": "2024-11-16T17:29:50.174Z",
+          "download": "1899789807",
+          "description": "A black metallic colored Maybach Mercedes-Benz GLS 600 SUV and a luxury home in Houston Texas",
+          "brandingToWebsite": false,
+          "title": "A black metallic colored Maybach Mercedes-Benz GLS 600 SUV and a luxury home in Houston Texas",
+          "caption": "Houston, TX USA 07-27-2023 - A black metallic colored Maybach Mercedes-Benz GLS 600 SUV and a luxury home in Houston Texas",
+          "__v": 0
+        },
+        "altText": "A black metallic colored Maybach Mercedes-Benz GLS 600 SUV and a luxury home in Houston Texas"
+      },
+      "buttons": {
+        "enabled": true,
+        "items": [
+          {
+            "label": "✨ جديد: خدمة من الباب للباب – احجز الآن",
+            "type": "url",
+            "link": "https://rtd-production-e284.up.railway.app/",
+            "style": {
+              "name": "style1"
+            },
+            "newPage": true
+          }
+        ]
+      },
+      "tagline": "",
+      "content": "تواصل معنا على الرقم \n920033899",
+      "animation": {
+        "type": "fadeIn",
+        "speed": "medium"
+      },
+      "divider": "waveRight",
+      "border": {
+        "type": "solid",
+        "color": "#6dc7be",
+        "width": "7"
+      },
+      "bodyTextStyle": "md"
+    },
+    {
+      "_id": "6739c721dcbf7d48c98a2071",
+      "WebsiteBlock": {
+        "_id": "629f98a1eb0b4972268051a6",
+        "type": "list",
+        "name": "List",
+        "source": "durable",
+        "category": "section",
+        "order": 10,
+        "taxonomy": "section",
+        "categories": [
+          "services"
+        ]
+      },
+      "logging": [],
+      "type": "service-list",
+      "idx": 2,
+      "items": [
+        {
+          "title": "كلاسك ",
+          "content": "Experience opulence on wheels with our chauffeured luxury vans, delivering first-class comfort and style.",
+          "idx": 0,
+          "button": {
+            "label": "تعرف عليها",
+            "type": "page",
+            "link": "/sim-vip",
+            "newPage": false,
+            "page": "678cc1b9755e5bd67f271c9f"
+          },
+          "image": {
+            "_id": "677d04bda4ac2644051af878",
+            "author": "",
+            "authorLink": "",
+            "type": "library",
+            "url": "/media/shared/3bn4hXsNDSXV-lc5y0hZe.jpg",
+            "key": "blocks/3bn4hXsNDSXV5hJf4TV2cBI2isBMlQahcQAK3GEZiRQBZzsh17DnGVuMlc5y0hZe.jpg",
+            "Business": "6738d68d4ecb32146bcaec36",
+            "createdAt": "2025-01-07T10:41:01.089Z",
+            "brandingToWebsite": false,
+            "__v": 0,
+            "id": "677d04bda4ac2644051af878"
+          },
+          "imageAltText": "Luxury car interior with three brown leather seats, quilted stitching, and adjustable headrests."
+        },
+        {
+          "title": "التنفيذي ",
+          "content": "Tailor your journey with bespoke group travel packages for a sophisticated, seamless adventure.",
+          "idx": 1,
+          "button": {
+            "label": "تعرف عليها",
+            "type": "page",
+            "link": "/vvip",
+            "newPage": false,
+            "page": "678cbfb4c028cf7940223f8c"
+          },
+          "image": {
+            "_id": "677d045de138f3360fd0e6ea",
+            "author": "",
+            "authorLink": "",
+            "type": "library",
+            "url": "/media/shared/18KkJ4bwp8rk-diNR0Bqa.jpg",
+            "key": "blocks/18KkJ4bwp8rkZwshxYnIxfxEvIsM9uKU4puJkCTaHKYxju4tJwb04e7IdiNR0Bqa.jpg",
+            "Business": "6738d68d4ecb32146bcaec36",
+            "createdAt": "2025-01-07T10:39:25.492Z",
+            "brandingToWebsite": false,
+            "__v": 0,
+            "id": "677d045de138f3360fd0e6ea"
+          },
+          "imageAltText": "Luxurious vehicle interior with leather seats, ambient lighting, and a large screen at the front.",
+          "imagePositionX": "0%",
+          "imagePositionY": "50%"
+        },
+        {
+          "title": "رويال",
+          "content": "Arrive in style at any event with our exclusive van services ensuring elegance and punctuality.",
+          "idx": 2,
+          "button": {
+            "label": "تعرف عليها",
+            "type": "page",
+            "link": "/new-page-2",
+            "page": "6770f32bb891d391a989b594"
+          },
+          "image": {
+            "_id": "677d024da4ac2644051adb05",
+            "url": "/media/shared/24ZDkUuWedw2-R0h2dLfG.jpg",
+            "author": "",
+            "authorLink": "",
+            "type": "library"
+          },
+          "imageAltText": "Luxurious car interior with dim lighting, featuring plush blue leather seats and a sleek design."
+        }
+      ],
+      "showImage": true,
+      "showIcon": false,
+      "showHeading": true,
+      "showContent": false,
+      "showButton": true,
+      "headline": "استمتع برحلات فاخرة على اسطولنا المتنوع",
+      "tagline": "رحلة فاخرة",
+      "cornerRadius": "medium",
+      "layers": {
+        "image": {
+          "enabled": false
+        },
+        "overlay": {
+          "type": "solid",
+          "direction": null
+        },
+        "palette": "color2"
+      },
+      "spacing": {
+        "minHeight": "min-h-60",
+        "top": "medium",
+        "bottom": "medium"
+      },
+      "align": "center",
+      "imageFit": "cover",
+      "aspectRatio": "1:1",
+      "itemsSize": "medium",
+      "taglineStyle": "badge",
+      "textSettings": {
+        "position": "below",
+        "background": {
+          "color": "#000000",
+          "amount": 80
+        }
+      },
+      "border": {
+        "type": "solid",
+        "color": "#6dc7be",
+        "width": "10"
+      },
+      "generating": null,
+      "button": {
+        "label": "Button",
+        "type": "url",
+        "link": "#",
+        "style": {
+          "name": "style1"
+        }
+      },
+      "fullContentLink": false,
+      "divider": "curveDown",
+      "headingTextStyle": "sm",
+      "bodyTextStyle": "sm"
+    },
+    {
+      "_id": "6739c722dcbf7d48c98a2073",
+      "WebsiteBlock": {
+        "_id": "6509adde61182ddb2cacfef9",
+        "type": "pricing-table",
+        "name": "Pricing Table",
+        "source": "durable",
+        "category": "section",
+        "order": 19,
+        "taxonomy": "section",
+        "categories": [
+          "services"
+        ]
+      },
+      "logging": [],
+      "type": "pricing-table",
+      "idx": 3,
+      "items": [
+        {
+          "idx": 0,
+          "title": "خدمة النقل من المطار",
+          "price": "700 SAR",
+          "unit": "تبداء للخدمة  ",
+          "items": [
+            "مياه",
+            "Wi-Fi",
+            "شاشة ",
+            "خصوصية عالية ",
+            "مكينة قهوة "
+          ],
+          "content": "تكون الرحلات من المطار الى وسط مدينة الرياض ",
+          "highlighted": false,
+          "button": {
+            "label": "More info",
+            "type": "page",
+            "link": ""
+          }
+        },
+        {
+          "idx": 1,
+          "title": "خدمة النقل بالساعة",
+          "price": "1000 SAR ",
+          "unit": "4 Hour",
+          "items": [
+            "مياه",
+            "خصوصة عالية",
+            "Wi-Fi",
+            "شاشة ",
+            "مكينة قهوة"
+          ],
+          "content": " تكون الرحلة الى اي مكان في غضون الوقت المحدد",
+          "highlighted": true,
+          "button": {
+            "label": "More info",
+            "type": "url",
+            "link": "#"
+          },
+          "highlightLabel": "Popular"
+        },
+        {
+          "idx": 2,
+          "title": "خدمة كامل اليوم ",
+          "price": "2500 SAR ",
+          "unit": " تبداء لليوم ",
+          "items": [
+            "مشروبات",
+            "خصوصية عالية",
+            "Wi-Fi",
+            "مرشد سياحي عن الرغبة",
+            "مكينة قهوة"
+          ],
+          "content": "استمتع بيوم كامل من الفاخر، المصمم للعمل أو الترفيه مع أقصى درجات الراحة",
+          "highlighted": false,
+          "button": {
+            "label": "More info",
+            "type": "url",
+            "link": "#"
+          }
+        },
+        {
+          "idx": 2,
+          "title": "خدمة النقل من الرياض الى القصيم - الشرقية ",
+          "price": "3000 SAR",
+          "unit": "تبداء للرحلة اتجاه واحد",
+          "items": [
+            "مياه",
+            "Wi-Fi",
+            "شاشة ",
+            "خصوصية عالية ",
+            "مكينة قهوة "
+          ],
+          "content": "تكون الرحلات من الرياض الى وسط مدينة القصيم  او الشرقية للاتجاه الواحد  ",
+          "highlighted": false,
+          "button": {
+            "label": "More info",
+            "type": "page",
+            "link": ""
+          }
+        }
+      ],
+      "showImage": false,
+      "showContent": true,
+      "showButton": false,
+      "showSubItems": true,
+      "headline": "اسعارنا",
+      "cornerRadius": "large",
+      "layers": {
+        "image": {
+          "enabled": true,
+          "media": {
+            "_id": "67627a35b2eb3ce75a7b2b03",
+            "url": "/media/home/backgrounds/0s1higwMh3qp-k13dZvdI.png",
+            "author": "",
+            "authorLink": "",
+            "type": "library"
+          },
+          "opacity": 22,
+          "blur": "moderate",
+          "positionX": "30%",
+          "positionY": "0%",
+          "altText": "Seamless pattern of turquoise geometric shapes arranged diagonally on a white background."
+        },
+        "overlay": {
+          "type": "solid",
+          "direction": null
+        },
+        "palette": "color2"
+      },
+      "spacing": {
+        "minHeight": "min-h-60",
+        "top": "medium",
+        "bottom": "medium"
+      },
+      "align": "center",
+      "imageFit": "cover",
+      "aspectRatio": "16:9",
+      "button": {
+        "style": {
+          "name": "style1"
+        },
+        "label": "",
+        "type": "url",
+        "link": "#"
+      },
+      "border": {
+        "type": "solid",
+        "color": "#6dc7be",
+        "width": "10"
+      },
+      "generating": null,
+      "headingTextStyle": "lg",
+      "bodyTextStyle": "sm",
+      "style": "filled",
+      "divider": "curveDown"
+    },
+    {
+      "_id": "674ea8aa39850eb34d19ad58",
+      "WebsiteBlock": {
+        "_id": "629f98a1eb0b4972268051a9",
+        "type": "contact",
+        "name": "Contact form",
+        "source": "durable",
+        "category": "section",
+        "order": 17,
+        "taxonomy": "section",
+        "categories": [
+          "contact"
+        ]
+      },
+      "logging": [],
+      "type": "contact",
+      "idx": 4,
+      "content": "<h3>تعاقد معنا في رتد للتتميز بضيافتك </h3>\n<p>بنكون في خدمتك في اقرب وقت ممكن </p>",
+      "sendButtonLabel": "ارسل ",
+      "fields": [
+        {
+          "_id": "name",
+          "type": "text",
+          "name": "name",
+          "required": true,
+          "label": "الاسم "
+        },
+        {
+          "_id": "email",
+          "type": "text",
+          "name": "email",
+          "required": true,
+          "label": "البريد الالكتروني "
+        },
+        {
+          "_id": "phone",
+          "name": "phone",
+          "fieldName": "phone",
+          "fieldType": "standard",
+          "type": "text",
+          "label": "رقم الجوال"
+        },
+        {
+          "_id": "company",
+          "name": "company",
+          "fieldName": "company",
+          "fieldType": "standard",
+          "type": "text",
+          "label": "اسم الشركة"
+        },
+        {
+          "_id": "message",
+          "type": "textarea",
+          "name": "message",
+          "required": true,
+          "label": "مضمون الرسالة "
+        }
+      ],
+      "version": 2,
+      "button": {
+        "label": "Send",
+        "type": "url",
+        "link": "#",
+        "style": {
+          "name": "style2"
+        }
+      },
+      "successMessage": "<h3> ! شرفتنا </h3>\n<p>بنتواصل معك في أقرب وقت ممكن</p>",
+      "layers": {
+        "image": {
+          "enabled": false,
+          "media": {
+            "_id": "676280fbb859e7952b1315a6",
+            "author": "",
+            "authorLink": "",
+            "type": "library",
+            "url": "/media/home/backgrounds/36V1I3JLjFFk-4863Fajm.png",
+            "key": "covers/36V1I3JLjFFk8LOWks7BhAz6RrifeUHwGv0wZ8nCD99j9zIlcSI8T64w4863Fajm.png",
+            "Business": "6738d68d4ecb32146bcaec36",
+            "createdAt": "2024-12-18T07:59:55.591Z",
+            "brandingToWebsite": false,
+            "__v": 0,
+            "id": "676280fbb859e7952b1315a6"
+          },
+          "opacity": 44,
+          "blur": "light"
+        },
+        "overlay": {
+          "type": "solid",
+          "direction": null
+        },
+        "palette": "color2"
+      },
+      "spacing": {
+        "minHeight": "min-h-60",
+        "top": "small",
+        "bottom": "small"
+      },
+      "align": "left",
+      "fieldStyle": {
+        "opacity": 22
+      },
+      "animation": {
+        "type": "fadeIn",
+        "speed": "medium"
+      },
+      "divider": "curveDown",
+      "customizeFieldsLabel": true,
+      "image": {
+        "enabled": false,
+        "media": {
+          "_id": "676272d8b2eb3ce75a7ae6c6",
+          "author": "",
+          "authorLink": "",
+          "type": "library",
+          "url": "/media/home/23b9a5SoXWLf-6ds1he0b.png",
+          "key": "blocks/23b9a5SoXWLfqt6exjxUZTZMlqyNfwULX37NYmEv8jPPRDyIepVpl42E6ds1he0b.png",
+          "Business": "6738d68d4ecb32146bcaec36",
+          "createdAt": "2024-12-18T06:59:36.368Z",
+          "brandingToWebsite": false,
+          "__v": 0,
+          "id": "676272d8b2eb3ce75a7ae6c6"
+        },
+        "altText": "Geometric pattern with alternating black and teal chevrons on a white background."
+      }
+    },
+    {
+      "_id": "6739c71fdcbf7d48c98a206f",
+      "WebsiteBlock": {
+        "_id": "629f98a1eb0b4972268051a8",
+        "type": "location",
+        "name": "Location",
+        "source": "durable",
+        "category": "section",
+        "order": 16,
+        "taxonomy": "section",
+        "categories": [
+          "location"
+        ]
+      },
+      "logging": [],
+      "type": "map",
+      "idx": 5,
+      "headline": "موقعنا ",
+      "address": "الرياض Saudi Arabia",
+      "latLng": {
+        "lat": 24.7135517,
+        "lng": 46.6752957
+      },
+      "cornerRadius": "default",
+      "layers": {
+        "image": {
+          "enabled": false
+        },
+        "overlay": {
+          "type": "solid",
+          "color1": "#6dc7be",
+          "color2": "#000000"
+        },
+        "palette": "custom",
+        "foreground": {
+          "accent": "#1E1A1A"
+        }
+      },
+      "spacing": {
+        "minHeight": "min-h-60",
+        "top": "medium",
+        "bottom": "medium"
+      },
+      "align": "right",
+      "style": "background",
+      "headingTextStyle": "sm",
+      "theme": "dark",
+      "marker": "#FFFFFF",
+      "border": {
+        "type": "solid",
+        "color": "#6dc7be",
+        "width": "10"
+      },
+      "generating": null,
+      "bodyTextStyle": "sm",
+      "animation": {
+        "type": "fadeIn",
+        "speed": "medium"
+      },
+      "divider": "curveUp",
+      "additional": []
+    }
+  ]
+}
